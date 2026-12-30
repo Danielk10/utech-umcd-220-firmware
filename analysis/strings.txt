@@ -1,0 +1,60 @@
+# Cadenas ASCII imprimibles (>=4) - UTECH UMCD-220
+# Generado sobre el volcado original y la imagen decodificada.
+# Nota: las cadenas del rango 0x17A0-0x17FF son tablas empaquetadas, no mensajes.
+# Las cadenas "ZZZ..." del volcado crudo son relleno 0xFF transformado (0xFF XOR 0xA5 = 0x5A).
+
+[Cabecera cruda 0x0000-0x003F]
+0x0018  04L-001
+0x0030  001.
+
+[Imagen decodificada 0x0040-0x19FF]
+0x0040  001.
+0x00A0  SUNPLUS
+0x0110  reserved area
+0x0493  <SDJ5
+0x0513  <gE)5
+0x0537  $!xn
+0x057B  4!xn
+0x0D1E  B$! @
+0x0E9F  $! @
+0x0EFE  B0@(
+0x0F0A  B$!(
+0x1085  @[3 
+0x11A5   z3v
+0x12A1   z3c
+0x13A9  @{'A
+0x13D9  A{'=
+0x1429  @{'!
+0x1439  @{'%
+0x17A0  Y[cbaZHIKSRQJ<=?
+0x17B8  hiksrqjX!
+0x17D0  CBA>()+321*
+0x1941   0@P`p
+0x1960  @P`p
+0x197C   (08
+
+[Imagen decodificada 0x1A00-0x263FF: solo cadenas >=8, sin significado esperado]
+0x01DC6  ed$d$"RN]g
+0x0244D  ST"$r""\
+0x02470  *$7UHNk.
+0x033EE  fCy,mbQ@
+0x03670  ~S{mC&sH
+0x06106  ?283m0_x
+0x08571  g08|5Z1)
+0x08D2D  #eno[~]v`
+0x08DE6  '%|H3Xc&
+0x0CE09  >-pMz}PG[$l
+0x0D220  &.]1I}B.k
+0x0D64E  ODmZ"VUJ
+0x0E8D7  c4:6:2t0
+0x179ED  0IP+arS+
+0x17D15  6!h]6H/h]
+0x1901B  z9h~hE`:
+0x19699  `((MUVhC
+0x1A191  512,nbbX
+0x1AB4C  3@e'#O`{1
+0x1D6A4  6FJ[&HlS$
+0x1E0BD  rP>ak8@n
+0x228F2  y*@yYhYp
+0x233C5  PbqcQAO/
+0x25FAA  3.gtg\Lk

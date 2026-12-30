@@ -1,0 +1,1544 @@
+# Desensamblado MIPS32 little-endian (llvm-objdump) - UTECH UMCD-220
+# Generado desde firmware/utech_umcd-220_decoded_0x26400.bin con seccion .text en VMA 0x88000000.
+# Direccion mostrada = 0x88000000 + offset de archivo (alias KSEG0 de la flash).
+# Bytes de instruccion en orden de archivo (little-endian).
+# AVISO 1: 0x0040-0x022F contiene cadenas/metadatos/rutinas cortas; el flujo principal de arranque comienza en 0x0230.
+# AVISO 2: 0x1740-0x19FF son tablas de datos; su desensamblado es solo ruido, no codigo.
+# AVISO 3: llvm-objdump imprime destinos JAL como 0x80000c0 (= 0x080000C0); en ejecucion desde KSEG0 seria 0x880000C0.
+# AVISO 4: las anotaciones <..._size+0x7ff...> para RAM 0x801xxxxx son artefactos del ELF contenedor, no del firmware.
+
+utech_dec_vma.elf:	file format elf32-mips
+
+Disassembly of section .text:
+
+88000000 <_binary_utech_umcd_220_decoded_bin_start>:
+88000040: 30 30 31 2e  	sltiu	$17, $17, 0x3030 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdcc30>
+		...
+88000050: ba e1 18 90  	lbu	$24, -0x1e46($zero)
+		...
+88000068: 69 00 00 10  	b	0x88000210 <_binary_utech_umcd_220_decoded_bin_start+0x210>
+8800006c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000070: 08 00 e0 03  	jr	$ra
+		...
+88000080: 32 00 40 00  	tlt	$2, $zero <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000084: 10 00 57 55  	bnel	$10, $23, 0x880000c8 <_binary_utech_umcd_220_decoded_bin_start+0xc8>
+88000088: 10 00 0e 00  	<unknown>
+8800008c: 00 00 5a 55  	bnel	$10, $26, 0x88000090 <_binary_utech_umcd_220_decoded_bin_start+0x90>
+88000090: f8 03 00 0a  	j	0x8000fe0 <_binary_utech_umcd_220_decoded_bin_start+0xfe0>
+		...
+880000a0: 53 55 4e 50  	beql	$2, $14, 0x880155f0 <_binary_utech_umcd_220_decoded_bin_start+0x155f0>
+880000a4: 4c 55 53 00  	syscall	0x14d55 <_binary_utech_umcd_220_decoded_bin_size+0x7ffee955>
+		...
+880000b0: ff ff ff ff  	<unknown>
+880000b4: ff ff ff ff  	<unknown>
+880000b8: ff ff ff ff  	<unknown>
+880000bc: ff ff ff ff  	<unknown>
+880000c0: 13 00 63 34  	ori	$3, $3, 0x13 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c13>
+880000c4: 00 a0 82 40  	mtc0	$2, $20, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+		...
+880000d0: 00 a0 03 40  	mfc0	$3, $20, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880000d4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880000d8: ef ff 63 30  	andi	$3, $3, 0xffef <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bef>
+880000dc: ec ff 62 30  	andi	$2, $3, 0xffec <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bec>
+		...
+880000e8: 08 00 e0 03  	jr	$ra
+		...
+880000f8: 00 a0 83 40  	mtc0	$3, $20, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+		...
+88000110: 72 65 73 65  	<unknown>
+88000114: 72 76 65 64  	<unknown>
+88000118: 20 61 72 65  	<unknown>
+8800011c: 61 00 00 00  	<unknown>
+		...
+88000200: ff ff ff ff  	<unknown>
+88000204: ff ff ff ff  	<unknown>
+88000208: ff ff ff ff  	<unknown>
+8800020c: ff ff ff ff  	<unknown>
+88000210: ff ff ff ff  	<unknown>
+88000214: ff ff ff ff  	<unknown>
+88000218: ff ff ff ff  	<unknown>
+8800021c: ff ff ff ff  	<unknown>
+88000220: 08 00 00 01  	jr	$8
+		...
+88000230: 30 00 00 0e  	jal	0x80000c0 <_binary_utech_umcd_220_decoded_bin_start+0xc0>
+88000234: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000238: 00 88 08 3c  	lui	$8, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+8800023c: a0 02 08 25  	addiu	$8, $8, 0x2a0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9ea0>
+88000240: 00 80 02 3c  	lui	$2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000244: e4 25 45 24  	addiu	$5, $2, 0x25e4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc1e4>
+88000248: 00 00 82 8c  	lw	$2, 0x0($4)
+8800024c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000250: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000254: 40 17 44 24  	addiu	$4, $2, 0x1740 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb340>
+88000258: 00 80 02 3c  	lui	$2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800025c: 00 24 43 24  	addiu	$3, $2, 0x2400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc000>
+88000260: 04 00 84 24  	addiu	$4, $4, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88000264: 00 80 02 3c  	lui	$2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000268: f0 25 43 24  	addiu	$3, $2, 0x25f0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc1f0>
+8800026c: 00 80 02 3c  	lui	$2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000270: 00 00 62 ac  	sw	$2, 0x0($3)
+88000274: 04 00 63 24  	addiu	$3, $3, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88000278: 2b 10 65 00  	sltu	$2, $3, $5
+8800027c: fa ff 40 14  	bnez	$2, 0x88000268 <_binary_utech_umcd_220_decoded_bin_start+0x268>
+88000280: fc ff 40 14  	bnez	$2, 0x88000274 <_binary_utech_umcd_220_decoded_bin_start+0x274>
+88000284: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000288: 08 00 e0 03  	jr	$ra
+8800028c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000290: d0 4f 45 24  	addiu	$5, $2, 0x4fd0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdebd0>
+88000294: 00 00 60 ac  	sw	$zero, 0x0($3)
+88000298: 04 00 63 24  	addiu	$3, $3, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+8800029c: 2b 10 65 00  	sltu	$2, $3, $5
+880002a0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002a4: fe bf 16 3c  	lui	$22, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+880002a8: 00 80 d6 36  	ori	$22, $22, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+880002ac: 00 17 c9 8e  	lw	$9, 0x1700($22)
+880002b0: 00 60 09 40  	mfc0	$9, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002b4: 40 10 08 3c  	lui	$8, 0x1040 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac40>
+880002b8: 00 60 88 40  	mtc0	$8, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002bc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002c0: 70 00 c9 ae  	sw	$9, 0x70($22)
+880002c4: 70 00 ca 8e  	lw	$10, 0x70($22)
+880002c8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002cc: 00 08 4a 31  	andi	$10, $10, 0x800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda400>
+880002d0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002d4: f7 ff 29 31  	andi	$9, $9, 0xfff7 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bf7>
+880002d8: 00 17 c9 ae  	sw	$9, 0x1700($22)
+880002dc: 1f 58 09 24  	addiu	$9, $zero, 0x581f <_binary_utech_umcd_220_decoded_bin_size+0x7ffdf41f>
+880002e0: 38 00 c9 ae  	sw	$9, 0x38($22)
+880002e4: 3c 00 ca ae  	sw	$10, 0x3c($22)
+880002e8: e8 03 0b 24  	addiu	$11, $zero, 0x3e8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9fe8>
+880002ec: ff ff 6b 25  	addiu	$11, $11, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+880002f0: fc ff 40 15  	bnez	$10, 0x880002e4 <_binary_utech_umcd_220_decoded_bin_start+0x2e4>
+880002f4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880002f8: 04 00 09 24  	addiu	$9, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880002fc: 01 00 0a 24  	addiu	$10, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000300: ff ff 0a 34  	ori	$10, $zero, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+88000304: 08 00 c9 ae  	sw	$9, 0x8($22)
+88000308: 0c 00 ca ae  	sw	$10, 0xc($22)
+8800030c: 08 00 c0 ae  	sw	$zero, 0x8($22)
+88000310: fe ff 60 15  	bnez	$11, 0x8800030c <_binary_utech_umcd_220_decoded_bin_start+0x30c>
+88000314: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000318: 38 00 c0 ae  	sw	$zero, 0x38($22)
+8800031c: e0 ff 09 34  	ori	$9, $zero, 0xffe0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9be0>
+88000320: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000324: 0d 01 00 0e  	jal	0x8000434 <_binary_utech_umcd_220_decoded_bin_start+0x434>
+88000328: 21 20 00 00  	move	$4, $zero
+8800032c: f4 00 00 0e  	jal	0x80003d0 <_binary_utech_umcd_220_decoded_bin_start+0x3d0>
+88000330: 0c 00 c0 ae  	sw	$zero, 0xc($22)
+		...
+88000340: 20 80 05 3c  	lui	$5, 0x8020 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c20>
+88000344: 00 00 02 24  	addiu	$2, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000348: 00 00 82 ac  	sw	$2, 0x0($4)
+8800034c: 04 00 82 ac  	sw	$2, 0x4($4)
+88000350: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000354: 3f 01 00 0e  	jal	0x80004fc <_binary_utech_umcd_220_decoded_bin_start+0x4fc>
+88000358: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800035c: 00 80 04 3c  	lui	$4, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000360: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000364: 00 80 1d 3c  	lui	$sp, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000368: 00 14 bd 27  	addiu	$sp, $sp, 0x1400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb000>
+8800036c: 00 80 08 3c  	lui	$8, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000370: 08 00 82 ac  	sw	$2, 0x8($4)
+88000374: 0c 00 82 ac  	sw	$2, 0xc($4)
+88000378: 10 00 84 24  	addiu	$4, $4, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+8800037c: fa ff 85 14  	bne	$4, $5, 0x88000368 <_binary_utech_umcd_220_decoded_bin_start+0x368>
+88000380: 04 00 08 25  	addiu	$8, $8, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88000384: fd ff 1d 15  	bne	$8, $sp, 0x8800037c <_binary_utech_umcd_220_decoded_bin_start+0x37c>
+88000388: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800038c: 00 88 1c 3c  	lui	$gp, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000390: 00 04 08 25  	addiu	$8, $8, 0x400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda000>
+88000394: de fa 02 3c  	lui	$2, 0xfade <_binary_utech_umcd_220_decoded_bin_size+0x7ffe96de>
+88000398: de fa 42 34  	ori	$2, $2, 0xfade <_binary_utech_umcd_220_decoded_bin_size+0x7ffe96de>
+8800039c: 00 00 02 ad  	sw	$2, 0x0($8)
+880003a0: 09 f8 00 01  	jalr	$8
+880003a4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880003a8: f2 00 00 0e  	jal	0x80003c8 <_binary_utech_umcd_220_decoded_bin_start+0x3c8>
+880003ac: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880003b0: ec 16 9c 8f  	lw	$gp, 0x16ec($gp)
+880003b4: 00 88 08 3c  	lui	$8, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+880003b8: f0 16 08 8d  	lw	$8, 0x16f0($8)
+880003bc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880003c0: 3d 01 08 24  	addiu	$8, $zero, 0x13d <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d3d>
+880003c4: a7 19 09 24  	addiu	$9, $zero, 0x19a7 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb5a7>
+880003c8: 33 00 0a 24  	addiu	$10, $zero, 0x33 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c33>
+880003cc: 00 03 c8 ae  	sw	$8, 0x300($22)
+880003d0: da 02 00 0a  	j	0x8000b68 <_binary_utech_umcd_220_decoded_bin_start+0xb68>
+880003d4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880003d8: 08 00 e0 03  	jr	$ra
+880003dc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880003e0: c3 34 09 24  	addiu	$9, $zero, 0x34c3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdd0c3>
+880003e4: 30 03 c9 ae  	sw	$9, 0x330($22)
+880003e8: 01 05 0b 24  	addiu	$11, $zero, 0x501 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda101>
+880003ec: 14 03 cb ae  	sw	$11, 0x314($22)
+880003f0: 04 03 c9 ae  	sw	$9, 0x304($22)
+880003f4: 08 03 ca ae  	sw	$10, 0x308($22)
+880003f8: 01 00 09 24  	addiu	$9, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880003fc: 10 03 c9 ae  	sw	$9, 0x310($22)
+88000400: fe ff 20 14  	bnez	$1, 0x880003fc <_binary_utech_umcd_220_decoded_bin_start+0x3fc>
+88000404: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000408: 08 00 e0 03  	jr	$ra
+8800040c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000410: 01 00 09 24  	addiu	$9, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000414: 0c 03 c9 ae  	sw	$9, 0x30c($22)
+88000418: 00 40 01 24  	addiu	$1, $zero, 0x4000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddc00>
+8800041c: ff ff 21 24  	addiu	$1, $1, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000420: 30 03 c9 ae  	sw	$9, 0x330($22)
+88000424: 64 00 c9 8e  	lw	$9, 0x64($22)
+88000428: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800042c: ff 0f 29 31  	andi	$9, $9, 0xfff <_binary_utech_umcd_220_decoded_bin_size+0x7ffdabff>
+88000430: 64 00 09 24  	addiu	$9, $zero, 0x64 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c64>
+88000434: 10 03 c9 ae  	sw	$9, 0x310($22)
+88000438: c8 3c 09 24  	addiu	$9, $zero, 0x3cc8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdd8c8>
+8800043c: 08 00 e0 03  	jr	$ra
+88000440: 00 80 4a 35  	ori	$10, $10, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000444: 01 00 4a 35  	ori	$10, $10, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000448: 78 03 ca ae  	sw	$10, 0x378($22)
+8800044c: 00 00 ca 8e  	lw	$10, 0x0($22)
+88000450: 00 10 29 35  	ori	$9, $9, 0x1000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac00>
+88000454: 64 00 c9 ae  	sw	$9, 0x64($22)
+88000458: 78 03 ca 8e  	lw	$10, 0x378($22)
+		...
+88000464: c0 bf 08 3c  	lui	$8, 0xbfc0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bc0>
+88000468: 00 02 08 35  	ori	$8, $8, 0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9e00>
+8800046c: 00 00 09 8d  	lw	$9, 0x0($8)
+88000470: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000474: f0 00 4a 31  	andi	$10, $10, 0xf0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9cf0>
+88000478: a0 00 09 24  	addiu	$9, $zero, 0xa0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9ca0>
+8800047c: 09 00 2a 11  	beq	$9, $10, 0x880004a4 <_binary_utech_umcd_220_decoded_bin_start+0x4a4>
+88000480: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000484: 00 88 08 3c  	lui	$8, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000488: 90 00 08 25  	addiu	$8, $8, 0x90 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c90>
+8800048c: 00 00 ca 8e  	lw	$10, 0x0($22)
+88000490: 54 4d 0a 3c  	lui	$10, 0x4d54 <_binary_utech_umcd_220_decoded_bin_size+0x7ffde954>
+88000494: 53 44 4a 35  	ori	$10, $10, 0x4453 <_binary_utech_umcd_220_decoded_bin_size+0x7ffde053>
+88000498: 0a 00 2a 11  	beq	$9, $10, 0x880004c4 <_binary_utech_umcd_220_decoded_bin_start+0x4c4>
+8800049c: 06 00 08 25  	addiu	$8, $8, 0x6 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c06>
+880004a0: 98 00 08 25  	addiu	$8, $8, 0x98 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c98>
+880004a4: 00 00 09 95  	lhu	$9, 0x0($8)
+880004a8: 02 00 0a 95  	lhu	$10, 0x2($8)
+880004ac: 04 00 0b 95  	lhu	$11, 0x4($8)
+880004b0: 82 00 09 24  	addiu	$9, $zero, 0x82 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c82>
+880004b4: 03 00 49 15  	bne	$10, $9, 0x880004c4 <_binary_utech_umcd_220_decoded_bin_start+0x4c4>
+880004b8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880004bc: 00 88 08 3c  	lui	$8, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+880004c0: 08 00 e0 03  	jr	$ra
+880004c4: 10 00 cc ae  	sw	$12, 0x10($22)
+880004c8: 20 00 02 24  	addiu	$2, $zero, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+880004cc: 14 00 c2 ae  	sw	$2, 0x14($22)
+880004d0: 06 00 0c 95  	lhu	$12, 0x6($8)
+880004d4: 14 00 c9 ae  	sw	$9, 0x14($22)
+880004d8: 18 00 ca ae  	sw	$10, 0x18($22)
+880004dc: 1c 00 cb ae  	sw	$11, 0x1c($22)
+880004e0: 1c 00 c2 ae  	sw	$2, 0x1c($22)
+880004e4: ff ff 00 10  	b	0x880004e4 <_binary_utech_umcd_220_decoded_bin_start+0x4e4>
+880004e8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880004ec: 21 38 e0 03  	move	$7, $ra
+880004f0: 20 00 02 24  	addiu	$2, $zero, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+880004f4: 18 00 c2 ae  	sw	$2, 0x18($22)
+880004f8: 00 00 02 24  	addiu	$2, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880004fc: 08 00 e0 03  	jr	$ra
+88000500: 00 a0 0b 3c  	lui	$11, 0xa000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe3c00>
+88000504: dd 1a 0f 24  	addiu	$15, $zero, 0x1add <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb6dd>
+88000508: 4c 03 cf ae  	sw	$15, 0x34c($22)
+8800050c: 00 00 60 ad  	sw	$zero, 0x0($11)
+88000510: 23 01 09 3c  	lui	$9, 0x123 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d23>
+88000514: 67 45 29 35  	ori	$9, $9, 0x4567 <_binary_utech_umcd_220_decoded_bin_size+0x7ffde167>
+88000518: dc fe 0a 3c  	lui	$10, 0xfedc <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9adc>
+8800051c: 98 ba 4a 35  	ori	$10, $10, 0xba98 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5698>
+88000520: 00 00 e9 ad  	sw	$9, 0x0($15)
+88000524: 00 00 6f 8d  	lw	$15, 0x0($11)
+88000528: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800052c: 04 00 e0 15  	bnez	$15, 0x88000540 <_binary_utech_umcd_220_decoded_bin_start+0x540>
+88000530: 06 00 0c 24  	addiu	$12, $zero, 0x6 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c06>
+88000534: 00 02 0e 24  	addiu	$14, $zero, 0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9e00>
+88000538: 21 78 6e 01  	addu	$15, $11, $14
+8800053c: 77 01 00 0e  	jal	0x80005dc <_binary_utech_umcd_220_decoded_bin_start+0x5dc>
+88000540: e8 ff e9 15  	bne	$15, $9, 0x880004e4 <_binary_utech_umcd_220_decoded_bin_start+0x4e4>
+88000544: 30 00 02 24  	addiu	$2, $zero, 0x30 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c30>
+88000548: f5 1a 0f 24  	addiu	$15, $zero, 0x1af5 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb6f5>
+8800054c: 4c 03 cf ae  	sw	$15, 0x34c($22)
+88000550: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000554: 01 00 8c 25  	addiu	$12, $12, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000558: f7 ff 00 10  	b	0x88000538 <_binary_utech_umcd_220_decoded_bin_start+0x538>
+8800055c: 40 70 0e 00  	sll	$14, $14, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000560: 77 01 00 0e  	jal	0x80005dc <_binary_utech_umcd_220_decoded_bin_start+0x5dc>
+88000564: 00 00 e9 ad  	sw	$9, 0x0($15)
+88000568: 00 00 6f 8d  	lw	$15, 0x0($11)
+8800056c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000570: 00 00 60 ad  	sw	$zero, 0x0($11)
+88000574: 60 00 0d 24  	addiu	$13, $zero, 0x60 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c60>
+88000578: 00 80 0e 34  	ori	$14, $zero, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800057c: 21 78 6e 01  	addu	$15, $11, $14
+88000580: 40 70 0e 00  	sll	$14, $14, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000584: d7 ff e9 15  	bne	$15, $9, 0x880004e4 <_binary_utech_umcd_220_decoded_bin_start+0x4e4>
+88000588: 31 00 02 24  	addiu	$2, $zero, 0x31 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c31>
+8800058c: 25 60 8d 01  	or	$12, $12, $13
+88000590: 04 00 e0 15  	bnez	$15, 0x880005a4 <_binary_utech_umcd_220_decoded_bin_start+0x5a4>
+88000594: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000598: 10 00 ad 25  	addiu	$13, $13, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+8800059c: f7 ff 00 10  	b	0x8800057c <_binary_utech_umcd_220_decoded_bin_start+0x57c>
+880005a0: 21 78 6e 01  	addu	$15, $11, $14
+880005a4: 77 01 00 0e  	jal	0x80005dc <_binary_utech_umcd_220_decoded_bin_start+0x5dc>
+880005a8: 00 00 e9 ad  	sw	$9, 0x0($15)
+880005ac: 00 00 6f 8d  	lw	$15, 0x0($11)
+880005b0: 15 1a 0f 24  	addiu	$15, $zero, 0x1a15 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb615>
+880005b4: 4c 03 cf ae  	sw	$15, 0x34c($22)
+880005b8: 00 00 60 ad  	sw	$zero, 0x0($11)
+880005bc: 00 04 0e 24  	addiu	$14, $zero, 0x400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda000>
+880005c0: 00 0a 8c 35  	ori	$12, $12, 0xa00 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda600>
+880005c4: 08 00 e0 00  	jr	$7
+880005c8: 4c 03 cc ae  	sw	$12, 0x34c($22)
+880005cc: 03 00 02 24  	addiu	$2, $zero, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+880005d0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880005d4: 02 00 e0 15  	bnez	$15, 0x880005e0 <_binary_utech_umcd_220_decoded_bin_start+0x5e0>
+880005d8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880005dc: 00 10 8c 35  	ori	$12, $12, 0x1000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac00>
+880005e0: fc ff 40 14  	bnez	$2, 0x880005d4 <_binary_utech_umcd_220_decoded_bin_start+0x5d4>
+880005e4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880005e8: 08 00 e0 03  	jr	$ra
+880005ec: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880005f0: 30 01 c2 ae  	sw	$2, 0x130($22)
+880005f4: 30 01 c2 8e  	lw	$2, 0x130($22)
+880005f8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880005fc: 01 00 42 30  	andi	$2, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000600: fe bf 16 3c  	lui	$22, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88000604: 00 80 d6 36  	ori	$22, $22, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000608: 80 30 02 24  	addiu	$2, $zero, 0x3080 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdcc80>
+8800060c: 04 00 c0 ae  	sw	$zero, 0x4($22)
+88000610: 00 88 1c 3c  	lui	$gp, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000614: ec 16 9c 8f  	lw	$gp, 0x16ec($gp)
+88000618: 08 00 e0 03  	jr	$ra
+8800061c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000620: ff ff 03 34  	ori	$3, $zero, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+88000624: 03 00 02 24  	addiu	$2, $zero, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+88000628: 2c 00 c3 ae  	sw	$3, 0x2c($22)
+8800062c: 20 00 04 24  	addiu	$4, $zero, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000630: 08 00 c0 ae  	sw	$zero, 0x8($22)
+88000634: 0c 00 c2 ae  	sw	$2, 0xc($22)
+88000638: 7f ff 02 34  	ori	$2, $zero, 0xff7f <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9b7f>
+8800063c: 28 00 c2 ae  	sw	$2, 0x28($22)
+88000640: 20 0d c4 ae  	sw	$4, 0xd20($22)
+88000644: 05 05 05 24  	addiu	$5, $zero, 0x505 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda105>
+88000648: 24 0d c4 ae  	sw	$4, 0xd24($22)
+8800064c: 28 0d c4 ae  	sw	$4, 0xd28($22)
+88000650: 30 00 c3 ae  	sw	$3, 0x30($22)
+88000654: 34 00 c3 ae  	sw	$3, 0x34($22)
+88000658: 34 01 c2 ae  	sw	$2, 0x134($22)
+8800065c: 2d 00 02 24  	addiu	$2, $zero, 0x2d <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c2d>
+88000660: 00 0d c2 ae  	sw	$2, 0xd00($22)
+88000664: 04 0d c5 ae  	sw	$5, 0xd04($22)
+88000668: 08 0d c5 ae  	sw	$5, 0xd08($22)
+8800066c: 21 28 00 00  	move	$5, $zero
+88000670: f0 02 c2 ae  	sw	$2, 0x2f0($22)
+88000674: 00 f0 02 34  	ori	$2, $zero, 0xf000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe8c00>
+88000678: b0 03 c0 ae  	sw	$zero, 0x3b0($22)
+8800067c: 80 0d c4 26  	addiu	$4, $22, 0xd80 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda980>
+88000680: 01 00 a5 24  	addiu	$5, $5, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000684: 0e 00 a3 2c  	sltiu	$3, $5, 0xe <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0e>
+88000688: 04 00 82 ac  	sw	$2, 0x4($4)
+8800068c: f8 ff 60 14  	bnez	$3, 0x88000670 <_binary_utech_umcd_220_decoded_bin_start+0x670>
+88000690: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000694: 30 19 42 24  	addiu	$2, $2, 0x1930 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb530>
+88000698: 21 10 a2 00  	addu	$2, $5, $2
+8800069c: 00 00 42 90  	lbu	$2, 0x0($2)
+880006a0: 80 0f c0 ae  	sw	$zero, 0xf80($22)
+880006a4: 08 00 e0 03  	jr	$ra
+880006a8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880006ac: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+880006b0: 04 00 84 24  	addiu	$4, $4, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880006b4: 01 00 02 24  	addiu	$2, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880006b8: 80 0d c2 ae  	sw	$2, 0xd80($22)
+880006bc: 80 0f c2 ae  	sw	$2, 0xf80($22)
+880006c0: 21 20 00 00  	move	$4, $zero
+880006c4: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+880006c8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880006cc: 08 00 e0 03  	jr	$ra
+880006d0: 10 00 bf af  	sw	$ra, 0x10($sp)
+880006d4: b7 05 00 0e  	jal	0x80016dc <_binary_utech_umcd_220_decoded_bin_start+0x16dc>
+880006d8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880006dc: c6 05 00 0e  	jal	0x8001718 <_binary_utech_umcd_220_decoded_bin_start+0x1718>
+880006e0: 04 00 04 24  	addiu	$4, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880006e4: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+880006e8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880006ec: 08 00 e0 03  	jr	$ra
+880006f0: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+880006f4: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+880006f8: 10 00 bf af  	sw	$ra, 0x10($sp)
+880006fc: 9c 90 07 0c  	jal	0x1e4270 <_binary_utech_umcd_220_decoded_bin_size+0x801bde70>
+88000700: 0c 00 04 24  	addiu	$4, $zero, 0xc <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0c>
+88000704: 1c 01 c2 ae  	sw	$2, 0x11c($22)
+88000708: 00 01 c0 ae  	sw	$zero, 0x100($22)
+8800070c: 18 01 c0 ae  	sw	$zero, 0x118($22)
+88000710: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000714: ff ff 02 24  	addiu	$2, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000718: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+8800071c: 04 01 c2 ae  	sw	$2, 0x104($22)
+88000720: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000724: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000728: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800072c: 08 00 e0 03  	jr	$ra
+88000730: 10 00 bf af  	sw	$ra, 0x10($sp)
+88000734: a1 05 00 0e  	jal	0x8001684 <_binary_utech_umcd_220_decoded_bin_start+0x1684>
+88000738: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800073c: b1 05 00 0e  	jal	0x80016c4 <_binary_utech_umcd_220_decoded_bin_start+0x16c4>
+88000740: 3e 31 02 24  	addiu	$2, $zero, 0x313e <_binary_utech_umcd_220_decoded_bin_size+0x7ffdcd3e>
+88000744: 00 01 c2 ae  	sw	$2, 0x100($22)
+88000748: 51 01 02 24  	addiu	$2, $zero, 0x151 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d51>
+8800074c: 18 01 c2 ae  	sw	$2, 0x118($22)
+88000750: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000754: ff ff 02 24  	addiu	$2, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000758: 04 01 c2 ae  	sw	$2, 0x104($22)
+8800075c: 1c 01 c2 ae  	sw	$2, 0x11c($22)
+88000760: ff ff 84 24  	addiu	$4, $4, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000764: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000768: 21 10 80 00  	move	$2, $4
+8800076c: fd ff 40 1c  	bgtz	$2, 0x88000764 <_binary_utech_umcd_220_decoded_bin_start+0x764>
+88000770: 08 00 e0 03  	jr	$ra
+88000774: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000778: 21 10 80 00  	move	$2, $4
+8800077c: 05 00 40 18  	blez	$2, 0x88000794 <_binary_utech_umcd_220_decoded_bin_start+0x794>
+88000780: 18 00 bf af  	sw	$ra, 0x18($sp)
+88000784: 14 00 b1 af  	sw	$17, 0x14($sp)
+88000788: 10 00 b0 af  	sw	$16, 0x10($sp)
+8800078c: 80 02 84 af  	sw	$4, 0x280($gp)
+88000790: ff ff 84 24  	addiu	$4, $4, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000794: 08 00 e0 03  	jr	$ra
+88000798: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800079c: e0 ff bd 27  	addiu	$sp, $sp, -0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be0>
+880007a0: 21 88 40 00  	move	$17, $2
+880007a4: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+880007a8: 40 19 42 24  	addiu	$2, $2, 0x1940 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb540>
+880007ac: 21 10 02 02  	addu	$2, $16, $2
+880007b0: b7 05 00 0e  	jal	0x80016dc <_binary_utech_umcd_220_decoded_bin_start+0x16dc>
+880007b4: 21 80 80 00  	move	$16, $4
+880007b8: 64 00 04 24  	addiu	$4, $zero, 0x64 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c64>
+880007bc: da 01 00 0e  	jal	0x8000768 <_binary_utech_umcd_220_decoded_bin_start+0x768>
+880007c0: 0f 27 02 24  	addiu	$2, $zero, 0x270f <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc30f>
+880007c4: 02 19 03 00  	srl	$3, $3, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880007c8: e7 ff 42 24  	addiu	$2, $2, -0x19 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be7>
+880007cc: ff ff 41 04  	bgez	$2, 0x880007cc <_binary_utech_umcd_220_decoded_bin_start+0x7cc>
+880007d0: 00 00 43 90  	lbu	$3, 0x0($2)
+880007d4: 04 00 02 24  	addiu	$2, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880007d8: 38 00 c2 ae  	sw	$2, 0x38($22)
+880007dc: 0f 00 64 30  	andi	$4, $3, 0xf <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0f>
+880007e0: e7 ff 42 24  	addiu	$2, $2, -0x19 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be7>
+880007e4: ff ff 41 04  	bgez	$2, 0x880007e4 <_binary_utech_umcd_220_decoded_bin_start+0x7e4>
+880007e8: e7 ff 42 24  	addiu	$2, $2, -0x19 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be7>
+880007ec: 3c 00 c3 ae  	sw	$3, 0x3c($22)
+880007f0: e7 ff 42 24  	addiu	$2, $2, -0x19 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be7>
+880007f4: 04 80 02 34  	ori	$2, $zero, 0x8004 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c04>
+880007f8: 38 00 c2 ae  	sw	$2, 0x38($22)
+880007fc: 0f 27 02 24  	addiu	$2, $zero, 0x270f <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc30f>
+88000800: 80 80 82 34  	ori	$2, $4, 0x8080 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c80>
+88000804: 3c 00 c2 8e  	lw	$2, 0x3c($22)
+88000808: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800080c: 00 18 42 30  	andi	$2, $2, 0x1800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb400>
+88000810: 3c 00 c2 8e  	lw	$2, 0x3c($22)
+88000814: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000818: 00 18 42 30  	andi	$2, $2, 0x1800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb400>
+8800081c: 06 00 40 10  	beqz	$2, 0x88000838 <_binary_utech_umcd_220_decoded_bin_start+0x838>
+88000820: 0b 00 60 10  	beqz	$3, 0x88000850 <_binary_utech_umcd_220_decoded_bin_start+0x850>
+88000824: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000828: 36 01 00 0e  	jal	0x80004d8 <_binary_utech_umcd_220_decoded_bin_start+0x4d8>
+8800082c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000830: fc ff 40 14  	bnez	$2, 0x88000824 <_binary_utech_umcd_220_decoded_bin_start+0x824>
+88000834: 80 80 82 34  	ori	$2, $4, 0x8080 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c80>
+88000838: 0a 00 03 2a  	slti	$3, $16, 0xa <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0a>
+8800083c: 38 00 c2 ae  	sw	$2, 0x38($22)
+88000840: 10 00 b0 8f  	lw	$16, 0x10($sp)
+88000844: 21 10 00 00  	move	$2, $zero
+88000848: 08 00 e0 03  	jr	$ra
+8800084c: 20 00 bd 27  	addiu	$sp, $sp, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000850: af 05 00 0e  	jal	0x80016bc <_binary_utech_umcd_220_decoded_bin_start+0x16bc>
+88000854: 21 20 20 02  	move	$4, $17
+88000858: 18 00 bf 8f  	lw	$ra, 0x18($sp)
+8800085c: 14 00 b1 8f  	lw	$17, 0x14($sp)
+88000860: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+88000864: 10 00 bf af  	sw	$ra, 0x10($sp)
+88000868: e3 01 00 0e  	jal	0x800078c <_binary_utech_umcd_220_decoded_bin_start+0x78c>
+8800086c: 0a 00 04 24  	addiu	$4, $zero, 0xa <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0a>
+88000870: 0d 01 00 0e  	jal	0x8000434 <_binary_utech_umcd_220_decoded_bin_start+0x434>
+88000874: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000878: 10 02 00 0a  	j	0x8000840 <_binary_utech_umcd_220_decoded_bin_start+0x840>
+8800087c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000880: 21 10 00 00  	move	$2, $zero
+88000884: 08 00 e0 03  	jr	$ra
+88000888: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+8800088c: 95 80 02 34  	ori	$2, $zero, 0x8095 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c95>
+88000890: 24 00 02 24  	addiu	$2, $zero, 0x24 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c24>
+88000894: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000898: 18 09 c0 ae  	sw	$zero, 0x918($22)
+8800089c: 14 09 c2 ae  	sw	$2, 0x914($22)
+880008a0: a0 00 c0 ae  	sw	$zero, 0xa0($22)
+880008a4: a8 00 c0 ae  	sw	$zero, 0xa8($22)
+880008a8: c8 00 c2 ae  	sw	$2, 0xc8($22)
+880008ac: ff ff 02 34  	ori	$2, $zero, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+880008b0: 8c 00 c2 ae  	sw	$2, 0x8c($22)
+880008b4: 83 03 02 24  	addiu	$2, $zero, 0x383 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9f83>
+880008b8: 98 00 c2 ae  	sw	$2, 0x98($22)
+880008bc: 04 00 02 24  	addiu	$2, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880008c0: cf 07 02 24  	addiu	$2, $zero, 0x7cf <_binary_utech_umcd_220_decoded_bin_size+0x7ffda3cf>
+880008c4: d4 00 c2 ae  	sw	$2, 0xd4($22)
+880008c8: 03 00 02 24  	addiu	$2, $zero, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+880008cc: d0 00 c2 ae  	sw	$2, 0xd0($22)
+880008d0: c4 00 c2 ae  	sw	$2, 0xc4($22)
+880008d4: 42 00 02 24  	addiu	$2, $zero, 0x42 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c42>
+880008d8: c0 00 c0 ae  	sw	$zero, 0xc0($22)
+880008dc: d8 00 c2 ae  	sw	$2, 0xd8($22)
+880008e0: 0c 00 02 24  	addiu	$2, $zero, 0xc <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0c>
+880008e4: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+880008e8: a0 09 c2 ae  	sw	$2, 0x9a0($22)
+880008ec: 10 00 bf af  	sw	$ra, 0x10($sp)
+880008f0: 08 00 e0 03  	jr	$ra
+880008f4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880008f8: 73 60 02 24  	addiu	$2, $zero, 0x6073 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdfc73>
+880008fc: 54 00 c2 ae  	sw	$2, 0x54($22)
+88000900: ab 02 00 0e  	jal	0x8000aac <_binary_utech_umcd_220_decoded_bin_start+0xaac>
+88000904: 21 20 00 00  	move	$4, $zero
+88000908: 1c 02 00 0e  	jal	0x8000870 <_binary_utech_umcd_220_decoded_bin_start+0x870>
+8800090c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000910: af 01 00 0e  	jal	0x80006bc <_binary_utech_umcd_220_decoded_bin_start+0x6bc>
+88000914: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000918: 84 01 00 0e  	jal	0x8000610 <_binary_utech_umcd_220_decoded_bin_start+0x610>
+8800091c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000920: 24 10 43 00  	and	$2, $2, $3
+88000924: 34 18 c2 ae  	sw	$2, 0x1834($22)
+88000928: 34 18 c2 8e  	lw	$2, 0x1834($22)
+8800092c: df ff 03 24  	addiu	$3, $zero, -0x21 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bdf>
+88000930: 34 18 c4 8e  	lw	$4, 0x1834($22)
+88000934: 3c 00 c5 8e  	lw	$5, 0x3c($22)
+88000938: 34 18 c2 8e  	lw	$2, 0x1834($22)
+8800093c: 00 fe 03 24  	addiu	$3, $zero, -0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9a00>
+88000940: 24 10 43 00  	and	$2, $2, $3
+88000944: 3c 00 c2 ae  	sw	$2, 0x3c($22)
+88000948: 3c 00 c2 8e  	lw	$2, 0x3c($22)
+8800094c: f8 ff 03 24  	addiu	$3, $zero, -0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bf8>
+88000950: 37 00 42 34  	ori	$2, $2, 0x37 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c37>
+88000954: 34 18 c2 ae  	sw	$2, 0x1834($22)
+88000958: 3c 00 c2 8e  	lw	$2, 0x3c($22)
+8800095c: 3a 02 85 a7  	sh	$5, 0x23a($gp)
+88000960: 38 00 c2 8e  	lw	$2, 0x38($22)
+88000964: 46 02 84 a7  	sh	$4, 0x246($gp)
+88000968: 24 10 43 00  	and	$2, $2, $3
+8800096c: 38 00 c2 ae  	sw	$2, 0x38($22)
+88000970: 10 00 42 34  	ori	$2, $2, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+88000974: 3c 00 c2 ae  	sw	$2, 0x3c($22)
+88000978: 8c 36 02 24  	addiu	$2, $zero, 0x368c <_binary_utech_umcd_220_decoded_bin_size+0x7ffdd28c>
+8800097c: 40 00 c2 ae  	sw	$2, 0x40($22)
+88000980: 67 e6 06 0c  	jal	0x1b999c <_binary_utech_umcd_220_decoded_bin_size+0x8019359c>
+88000984: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000988: c1 01 00 0e  	jal	0x8000704 <_binary_utech_umcd_220_decoded_bin_start+0x704>
+8800098c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000990: 38 00 c2 8e  	lw	$2, 0x38($22)
+88000994: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000998: 01 00 42 34  	ori	$2, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+8800099c: 38 00 c2 ae  	sw	$2, 0x38($22)
+880009a0: bd 05 00 0e  	jal	0x80016f4 <_binary_utech_umcd_220_decoded_bin_start+0x16f4>
+880009a4: ff ff 04 34  	ori	$4, $zero, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+880009a8: c6 05 00 0e  	jal	0x8001718 <_binary_utech_umcd_220_decoded_bin_start+0x1718>
+880009ac: 01 00 04 24  	addiu	$4, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880009b0: 49 eb 06 0c  	jal	0x1bad24 <_binary_utech_umcd_220_decoded_bin_size+0x80194924>
+880009b4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009b8: 27 02 00 0e  	jal	0x800089c <_binary_utech_umcd_220_decoded_bin_start+0x89c>
+880009bc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009c0: 22 f3 06 0c  	jal	0x1bcc88 <_binary_utech_umcd_220_decoded_bin_size+0x80196888>
+880009c4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009c8: 7c f6 06 0c  	jal	0x1bd9f0 <_binary_utech_umcd_220_decoded_bin_size+0x801975f0>
+880009cc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009d0: d1 01 00 0e  	jal	0x8000744 <_binary_utech_umcd_220_decoded_bin_start+0x744>
+880009d4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009d8: be e9 06 0c  	jal	0x1ba6f8 <_binary_utech_umcd_220_decoded_bin_size+0x801942f8>
+880009dc: 21 20 00 00  	move	$4, $zero
+880009e0: fd ff 61 04  	bgez	$3, 0x880009d8 <_binary_utech_umcd_220_decoded_bin_start+0x9d8>
+880009e4: 04 00 42 24  	addiu	$2, $2, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880009e8: da fe 06 0c  	jal	0x1bfb68 <_binary_utech_umcd_220_decoded_bin_size+0x80199768>
+880009ec: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880009f0: 21 10 c0 02  	move	$2, $22
+880009f4: 0f 00 03 24  	addiu	$3, $zero, 0xf <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0f>
+880009f8: ff ff 63 24  	addiu	$3, $3, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+880009fc: c0 04 40 ac  	sw	$zero, 0x4c0($2)
+88000a00: 08 00 e0 03  	jr	$ra
+88000a04: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000a08: e0 ff bd 27  	addiu	$sp, $sp, -0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be0>
+88000a0c: 21 10 80 00  	move	$2, $4
+88000a10: b9 01 00 0e  	jal	0x80006e4 <_binary_utech_umcd_220_decoded_bin_start+0x6e4>
+88000a14: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a18: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000a1c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a20: 14 00 a0 af  	sw	$zero, 0x14($sp)
+88000a24: 21 18 40 00  	move	$3, $2
+88000a28: 01 00 02 24  	addiu	$2, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000a2c: 30 01 c2 ae  	sw	$2, 0x130($22)
+88000a30: 10 00 a4 27  	addiu	$4, $sp, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+88000a34: 18 00 bf af  	sw	$ra, 0x18($sp)
+88000a38: 10 00 a2 af  	sw	$2, 0x10($sp)
+88000a3c: 32 03 00 0e  	jal	0x8000cc8 <_binary_utech_umcd_220_decoded_bin_start+0xcc8>
+88000a40: 18 00 bf 8f  	lw	$ra, 0x18($sp)
+88000a44: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a48: 08 00 e0 03  	jr	$ra
+88000a4c: 20 00 bd 27  	addiu	$sp, $sp, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000a50: 30 01 c2 8e  	lw	$2, 0x130($22)
+88000a54: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a58: fd ff 40 10  	beqz	$2, 0x88000a50 <_binary_utech_umcd_220_decoded_bin_start+0xa50>
+88000a5c: 21 10 60 00  	move	$2, $3
+88000a60: 80 20 04 00  	sll	$4, $4, 0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c02>
+88000a64: 10 00 bf af  	sw	$ra, 0x10($sp)
+88000a68: 21 20 82 00  	addu	$4, $4, $2
+88000a6c: 00 00 84 8c  	lw	$4, 0x0($4)
+88000a70: ff ff 84 30  	andi	$4, $4, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+88000a74: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000a78: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+88000a7c: 00 1a 42 24  	addiu	$2, $2, 0x1a00 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb600>
+88000a80: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a84: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000a88: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000a8c: 08 00 e0 03  	jr	$ra
+88000a90: 0c 00 42 24  	addiu	$2, $2, 0xc <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0c>
+88000a94: 86 02 00 0e  	jal	0x8000a18 <_binary_utech_umcd_220_decoded_bin_start+0xa18>
+88000a98: 21 20 82 00  	addu	$4, $4, $2
+88000a9c: 30 00 00 0e  	jal	0x80000c0 <_binary_utech_umcd_220_decoded_bin_start+0xc0>
+88000aa0: 1b 80 02 3c  	lui	$2, 0x801b <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1b>
+88000aa4: ff ff 84 30  	andi	$4, $4, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+88000aa8: 10 00 bf af  	sw	$ra, 0x10($sp)
+88000aac: 06 00 80 10  	beqz	$4, 0x88000ac8 <_binary_utech_umcd_220_decoded_bin_start+0xac8>
+88000ab0: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000ab4: 08 00 e0 03  	jr	$ra
+88000ab8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000abc: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+88000ac0: 00 80 02 3c  	lui	$2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000ac4: 00 00 45 24  	addiu	$5, $2, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ac8: 98 02 00 0e  	jal	0x8000a60 <_binary_utech_umcd_220_decoded_bin_start+0xa60>
+88000acc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ad0: 00 88 45 24  	addiu	$5, $2, -0x7800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd2400>
+88000ad4: 06 00 80 04  	bltz	$4, 0x88000af0 <_binary_utech_umcd_220_decoded_bin_start+0xaf0>
+88000ad8: 03 00 82 28  	slti	$2, $4, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+88000adc: 04 00 40 10  	beqz	$2, 0x88000af0 <_binary_utech_umcd_220_decoded_bin_start+0xaf0>
+88000ae0: 08 00 e0 03  	jr	$ra
+88000ae4: 21 10 00 00  	move	$2, $zero
+88000ae8: 08 00 e0 03  	jr	$ra
+88000aec: 21 10 00 00  	move	$2, $zero
+88000af0: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000af4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000af8: 08 00 e0 03  	jr	$ra
+88000afc: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000b00: 01 00 63 24  	addiu	$3, $3, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000b04: 06 00 80 10  	beqz	$4, 0x88000b20 <_binary_utech_umcd_220_decoded_bin_start+0xb20>
+88000b08: 2b 40 67 00  	sltu	$8, $3, $7
+88000b0c: c0 04 c2 8e  	lw	$2, 0x4c0($22)
+88000b10: 08 00 e0 03  	jr	$ra
+88000b14: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b18: 11 00 e0 10  	beqz	$7, 0x88000b60 <_binary_utech_umcd_220_decoded_bin_start+0xb60>
+88000b1c: 21 18 00 00  	move	$3, $zero
+88000b20: 09 00 a0 10  	beqz	$5, 0x88000b48 <_binary_utech_umcd_220_decoded_bin_start+0xb48>
+88000b24: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b28: d4 04 c2 8e  	lw	$2, 0x4d4($22)
+		...
+88000b34: 00 80 42 30  	andi	$2, $2, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88000b38: 07 00 40 10  	beqz	$2, 0x88000b58 <_binary_utech_umcd_220_decoded_bin_start+0xb58>
+88000b3c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b40: 08 00 e0 03  	jr	$ra
+88000b44: 21 10 00 00  	move	$2, $zero
+88000b48: 08 00 e0 03  	jr	$ra
+88000b4c: 01 00 02 24  	addiu	$2, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000b50: 05 00 46 10  	beq	$2, $6, 0x88000b68 <_binary_utech_umcd_220_decoded_bin_start+0xb68>
+88000b54: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b58: f1 ff 00 15  	bnez	$8, 0x88000b20 <_binary_utech_umcd_220_decoded_bin_start+0xb20>
+88000b5c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b60: 3a 02 00 0e  	jal	0x80008e8 <_binary_utech_umcd_220_decoded_bin_start+0x8e8>
+88000b64: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b68: c4 09 c2 8e  	lw	$2, 0x9c4($22)
+88000b6c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b70: 08 00 e0 03  	jr	$ra
+88000b74: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b78: e8 ff bd 27  	addiu	$sp, $sp, -0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9be8>
+88000b7c: 10 00 bf af  	sw	$ra, 0x10($sp)
+88000b80: 29 e9 06 0c  	jal	0x1ba4a4 <_binary_utech_umcd_220_decoded_bin_size+0x801940a4>
+88000b84: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000b88: 12 00 02 24  	addiu	$2, $zero, 0x12 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c12>
+88000b8c: e5 05 82 a3  	sb	$2, 0x5e5($gp)
+88000b90: 00 02 42 34  	ori	$2, $2, 0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9e00>
+88000b94: c4 09 c2 ae  	sw	$2, 0x9c4($22)
+88000b98: d8 02 00 0e  	jal	0x8000b60 <_binary_utech_umcd_220_decoded_bin_start+0xb60>
+88000b9c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ba0: d5 00 80 a3  	sb	$zero, 0xd5($gp)
+88000ba4: d6 00 80 a3  	sb	$zero, 0xd6($gp)
+88000ba8: d7 00 80 a3  	sb	$zero, 0xd7($gp)
+88000bac: c4 14 c2 8e  	lw	$2, 0x14c4($22)
+88000bb0: d1 00 80 a3  	sb	$zero, 0xd1($gp)
+88000bb4: d2 00 80 a3  	sb	$zero, 0xd2($gp)
+88000bb8: d3 00 80 a3  	sb	$zero, 0xd3($gp)
+88000bbc: d4 00 80 a3  	sb	$zero, 0xd4($gp)
+88000bc0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000bc4: 04 00 42 34  	ori	$2, $2, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88000bc8: 84 09 c2 ae  	sw	$2, 0x984($22)
+88000bcc: a4 09 c2 8e  	lw	$2, 0x9a4($22)
+88000bd0: fb ff 03 24  	addiu	$3, $zero, -0x5 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bfb>
+88000bd4: 04 00 42 34  	ori	$2, $2, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88000bd8: c4 14 c2 ae  	sw	$2, 0x14c4($22)
+88000bdc: 84 09 c2 8e  	lw	$2, 0x984($22)
+88000be0: 7f ff 03 24  	addiu	$3, $zero, -0x81 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9b7f>
+88000be4: 80 00 42 34  	ori	$2, $2, 0x80 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c80>
+88000be8: c4 14 c2 ae  	sw	$2, 0x14c4($22)
+88000bec: 84 09 c2 8e  	lw	$2, 0x984($22)
+88000bf0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000bf4: 24 10 43 00  	and	$2, $2, $3
+88000bf8: a4 09 c2 ae  	sw	$2, 0x9a4($22)
+88000bfc: c4 14 c2 8e  	lw	$2, 0x14c4($22)
+88000c00: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000c04: 24 10 43 00  	and	$2, $2, $3
+88000c08: a4 09 c2 ae  	sw	$2, 0x9a4($22)
+88000c0c: 24 00 02 24  	addiu	$2, $zero, 0x24 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c24>
+88000c10: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000c14: 80 00 42 34  	ori	$2, $2, 0x80 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c80>
+88000c18: 84 09 c2 ae  	sw	$2, 0x984($22)
+88000c1c: a4 09 c2 8e  	lw	$2, 0x9a4($22)
+88000c20: e9 05 82 a3  	sb	$2, 0x5e9($gp)
+88000c24: 0f 00 02 24  	addiu	$2, $zero, 0xf <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c0f>
+88000c28: e4 05 82 a3  	sb	$2, 0x5e4($gp)
+88000c2c: 1b 00 02 24  	addiu	$2, $zero, 0x1b <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c1b>
+88000c30: dc 05 82 a7  	sh	$2, 0x5dc($gp)
+88000c34: 17 00 02 24  	addiu	$2, $zero, 0x17 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c17>
+88000c38: e8 05 82 a3  	sb	$2, 0x5e8($gp)
+88000c3c: 1a 00 02 24  	addiu	$2, $zero, 0x1a <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c1a>
+88000c40: 21 10 00 00  	move	$2, $zero
+88000c44: 08 00 e0 03  	jr	$ra
+88000c48: 18 00 bd 27  	addiu	$sp, $sp, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000c4c: 07 00 a0 18  	blez	$5, 0x88000c6c <_binary_utech_umcd_220_decoded_bin_start+0xc6c>
+88000c50: f5 05 82 a3  	sb	$2, 0x5f5($gp)
+88000c54: 32 e6 06 0c  	jal	0x1b98c8 <_binary_utech_umcd_220_decoded_bin_size+0x801934c8>
+88000c58: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000c5c: 10 00 bf 8f  	lw	$ra, 0x10($sp)
+88000c60: 25 10 62 00  	or	$2, $3, $2
+88000c64: fb ff a0 1c  	bgtz	$5, 0x88000c54 <_binary_utech_umcd_220_decoded_bin_start+0xc54>
+88000c68: 42 20 04 00  	srl	$4, $4, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000c6c: 08 00 e0 03  	jr	$ra
+88000c70: 21 10 00 00  	move	$2, $zero
+88000c74: 40 18 02 00  	sll	$3, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000c78: ff ff a5 24  	addiu	$5, $5, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000c7c: 01 00 82 30  	andi	$2, $4, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000c80: 21 18 62 00  	addu	$3, $3, $2
+88000c84: 01 00 64 90  	lbu	$4, 0x1($3)
+88000c88: 00 00 62 90  	lbu	$2, 0x0($3)
+88000c8c: 02 00 65 90  	lbu	$5, 0x2($3)
+88000c90: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000c94: 04 00 86 8c  	lw	$6, 0x4($4)
+88000c98: 00 00 83 8c  	lw	$3, 0x0($4)
+88000c9c: c2 10 06 00  	srl	$2, $6, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+88000ca0: 25 10 45 00  	or	$2, $2, $5
+88000ca4: 00 1e 03 00  	sll	$3, $3, 0x18 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c18>
+88000ca8: 25 10 43 00  	or	$2, $2, $3
+88000cac: 07 00 c6 30  	andi	$6, $6, 0x7 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c07>
+88000cb0: 00 22 04 00  	sll	$4, $4, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+88000cb4: 03 00 63 90  	lbu	$3, 0x3($3)
+88000cb8: 25 10 44 00  	or	$2, $2, $4
+88000cbc: 00 2c 05 00  	sll	$5, $5, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+88000cc0: ff 7f 12 3c  	lui	$18, 0x7fff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1bff>
+88000cc4: 20 00 b4 af  	sw	$20, 0x20($sp)
+88000cc8: 1c 00 b3 af  	sw	$19, 0x1c($sp)
+88000ccc: 10 00 b0 af  	sw	$16, 0x10($sp)
+88000cd0: 08 00 e0 03  	jr	$ra
+88000cd4: 06 10 c2 00  	srlv	$2, $2, $6
+88000cd8: d8 ff bd 27  	addiu	$sp, $sp, -0x28 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bd8>
+88000cdc: 18 00 b2 af  	sw	$18, 0x18($sp)
+88000ce0: ff ff 52 36  	ori	$18, $18, 0xffff <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9bff>
+88000ce4: 21 98 00 00  	move	$19, $zero
+88000ce8: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000cec: 21 20 00 02  	move	$4, $16
+88000cf0: 24 00 bf af  	sw	$ra, 0x24($sp)
+88000cf4: 14 00 b1 af  	sw	$17, 0x14($sp)
+88000cf8: 21 80 80 00  	move	$16, $4
+88000cfc: 21 a0 a0 00  	move	$20, $5
+88000d00: 04 00 02 ae  	sw	$2, 0x4($16)
+88000d04: 02 00 02 24  	addiu	$2, $zero, 0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c02>
+88000d08: 21 28 93 02  	addu	$5, $20, $19
+88000d0c: 21 20 00 02  	move	$4, $16
+88000d10: 21 88 40 00  	move	$17, $2
+88000d14: 04 00 02 8e  	lw	$2, 0x4($16)
+88000d18: 06 00 23 32  	andi	$3, $17, 0x6 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c06>
+88000d1c: 03 00 42 24  	addiu	$2, $2, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+88000d20: 21 20 40 00  	move	$4, $2
+88000d24: 15 00 40 04  	bltz	$2, 0x88000d7c <_binary_utech_umcd_220_decoded_bin_start+0xd7c>
+88000d28: 21 18 40 00  	move	$3, $2
+88000d2c: 01 00 22 32  	andi	$2, $17, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000d30: 23 00 62 14  	bne	$3, $2, 0x88000dc0 <_binary_utech_umcd_220_decoded_bin_start+0xdc0>
+88000d34: 21 30 40 02  	move	$6, $18
+88000d38: 6e 03 00 0e  	jal	0x8000db8 <_binary_utech_umcd_220_decoded_bin_start+0xdb8>
+88000d3c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000d40: f8 ff 03 24  	addiu	$3, $zero, -0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bf8>
+88000d44: 07 00 42 24  	addiu	$2, $2, 0x7 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c07>
+88000d48: 24 10 43 00  	and	$2, $2, $3
+88000d4c: 21 20 00 02  	move	$4, $16
+88000d50: 23 90 44 02  	subu	$18, $18, $4
+88000d54: ec ff 40 10  	beqz	$2, 0x88000d08 <_binary_utech_umcd_220_decoded_bin_start+0xd08>
+88000d58: 21 98 64 02  	addu	$19, $19, $4
+88000d5c: 04 00 02 8e  	lw	$2, 0x4($16)
+88000d60: 20 00 42 24  	addiu	$2, $2, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000d64: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000d68: 04 00 02 ae  	sw	$2, 0x4($16)
+88000d6c: 04 00 02 8e  	lw	$2, 0x4($16)
+88000d70: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000d74: 04 00 02 ae  	sw	$2, 0x4($16)
+88000d78: 04 00 02 8e  	lw	$2, 0x4($16)
+88000d7c: 21 20 00 02  	move	$4, $16
+88000d80: 20 00 b4 8f  	lw	$20, 0x20($sp)
+88000d84: 1c 00 b3 8f  	lw	$19, 0x1c($sp)
+88000d88: 18 00 b2 8f  	lw	$18, 0x18($sp)
+88000d8c: 14 00 b1 8f  	lw	$17, 0x14($sp)
+88000d90: 21 18 60 02  	move	$3, $19
+88000d94: 20 00 42 24  	addiu	$2, $2, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000d98: 04 00 02 ae  	sw	$2, 0x4($16)
+88000d9c: 24 00 bf 8f  	lw	$ra, 0x24($sp)
+88000da0: 63 03 00 0a  	j	0x8000d8c <_binary_utech_umcd_220_decoded_bin_start+0xd8c>
+88000da4: ff ff 03 24  	addiu	$3, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000da8: d0 ff bd 27  	addiu	$sp, $sp, -0x30 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bd0>
+88000dac: 28 00 b7 af  	sw	$23, 0x28($sp)
+88000db0: 10 00 b0 8f  	lw	$16, 0x10($sp)
+88000db4: 21 10 60 00  	move	$2, $3
+88000db8: 08 00 e0 03  	jr	$ra
+88000dbc: 28 00 bd 27  	addiu	$sp, $sp, 0x28 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c28>
+88000dc0: 1c 00 b3 af  	sw	$19, 0x1c($sp)
+88000dc4: 18 00 b2 af  	sw	$18, 0x18($sp)
+88000dc8: 10 00 b0 af  	sw	$16, 0x10($sp)
+88000dcc: 21 88 80 00  	move	$17, $4
+88000dd0: 24 00 b5 af  	sw	$21, 0x24($sp)
+88000dd4: 20 00 b4 af  	sw	$20, 0x20($sp)
+88000dd8: 14 00 b1 af  	sw	$17, 0x14($sp)
+88000ddc: 2c 00 bf af  	sw	$ra, 0x2c($sp)
+88000de0: 21 20 20 02  	move	$4, $17
+88000de4: 21 20 40 00  	move	$4, $2
+88000de8: 17 03 00 0e  	jal	0x8000c5c <_binary_utech_umcd_220_decoded_bin_start+0xc5c>
+88000dec: 09 00 05 24  	addiu	$5, $zero, 0x9 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c09>
+88000df0: 21 a8 a0 00  	move	$21, $5
+88000df4: 21 b8 c0 00  	move	$23, $6
+88000df8: 21 a0 00 00  	move	$20, $zero
+88000dfc: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000e00: 04 00 22 8e  	lw	$2, 0x4($17)
+88000e04: 82 18 03 00  	srl	$3, $3, 0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c02>
+88000e08: 07 00 42 24  	addiu	$2, $2, 0x7 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c07>
+88000e0c: 00 01 65 24  	addiu	$5, $3, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+88000e10: 21 18 40 00  	move	$3, $2
+88000e14: 60 00 42 2c  	sltiu	$2, $2, 0x60 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c60>
+88000e18: 68 00 40 10  	beqz	$2, 0x88000fbc <_binary_utech_umcd_220_decoded_bin_start+0xfbc>
+88000e1c: 90 01 62 2c  	sltiu	$2, $3, 0x190 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d90>
+88000e20: 00 01 a2 2c  	sltiu	$2, $5, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+88000e24: 12 00 40 10  	beqz	$2, 0x88000e70 <_binary_utech_umcd_220_decoded_bin_start+0xe70>
+88000e28: 1e 01 a2 2c  	sltiu	$2, $5, 0x11e <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d1e>
+88000e2c: 21 10 b4 02  	addu	$2, $21, $20
+88000e30: 04 00 22 ae  	sw	$2, 0x4($17)
+88000e34: 00 01 02 24  	addiu	$2, $zero, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+88000e38: 0a 00 a2 10  	beq	$5, $2, 0x88000e64 <_binary_utech_umcd_220_decoded_bin_start+0xe64>
+88000e3c: 21 18 80 02  	move	$3, $20
+88000e40: ff ff 03 24  	addiu	$3, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000e44: 2c 00 bf 8f  	lw	$ra, 0x2c($sp)
+88000e48: 28 00 b7 8f  	lw	$23, 0x28($sp)
+88000e4c: 24 00 b5 8f  	lw	$21, 0x24($sp)
+88000e50: 01 00 94 26  	addiu	$20, $20, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000e54: 00 00 45 a0  	sb	$5, 0x0($2)
+88000e58: 2a 10 97 02  	slt	$2, $20, $23
+88000e5c: e7 ff 40 14  	bnez	$2, 0x88000dfc <_binary_utech_umcd_220_decoded_bin_start+0xdfc>
+88000e60: 10 00 b0 8f  	lw	$16, 0x10($sp)
+88000e64: 21 10 60 00  	move	$2, $3
+88000e68: 08 00 e0 03  	jr	$ra
+88000e6c: 30 00 bd 27  	addiu	$sp, $sp, 0x30 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c30>
+88000e70: 20 00 b4 8f  	lw	$20, 0x20($sp)
+88000e74: 1c 00 b3 8f  	lw	$19, 0x1c($sp)
+88000e78: 18 00 b2 8f  	lw	$18, 0x18($sp)
+88000e7c: 14 00 b1 8f  	lw	$17, 0x14($sp)
+88000e80: 7c 19 42 24  	addiu	$2, $2, 0x197c <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb57c>
+88000e84: 5c 19 63 24  	addiu	$3, $3, 0x195c <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb55c>
+88000e88: 21 10 a2 00  	addu	$2, $5, $2
+88000e8c: 21 18 a3 00  	addu	$3, $5, $3
+88000e90: 48 00 40 10  	beqz	$2, 0x88000fb4 <_binary_utech_umcd_220_decoded_bin_start+0xfb4>
+88000e94: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000e98: 00 88 03 3c  	lui	$3, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000e9c: ff fe a5 24  	addiu	$5, $5, -0x101 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9aff>
+88000ea0: 21 20 40 00  	move	$4, $2
+88000ea4: 20 00 02 24  	addiu	$2, $zero, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000ea8: 38 00 02 12  	beq	$16, $2, 0x88000f8c <_binary_utech_umcd_220_decoded_bin_start+0xf8c>
+88000eac: 01 00 02 24  	addiu	$2, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000eb0: 00 00 50 90  	lbu	$16, 0x0($2)
+88000eb4: 00 00 72 90  	lbu	$18, 0x0($3)
+88000eb8: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000ebc: 21 20 20 02  	move	$4, $17
+88000ec0: 21 10 50 00  	addu	$2, $2, $16
+88000ec4: 21 18 43 02  	addu	$3, $18, $3
+88000ec8: 21 20 20 02  	move	$4, $17
+88000ecc: 04 00 22 ae  	sw	$2, 0x4($17)
+88000ed0: 04 10 02 02  	sllv	$2, $2, $16
+88000ed4: ff ff 43 24  	addiu	$3, $2, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000ed8: 04 00 22 8e  	lw	$2, 0x4($17)
+88000edc: 24 18 83 00  	and	$3, $4, $3
+88000ee0: 05 00 63 24  	addiu	$3, $3, 0x5 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c05>
+88000ee4: 04 00 23 ae  	sw	$3, 0x4($17)
+88000ee8: 21 20 40 00  	move	$4, $2
+88000eec: 17 03 00 0e  	jal	0x8000c5c <_binary_utech_umcd_220_decoded_bin_start+0xc5c>
+88000ef0: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000ef4: 03 00 72 24  	addiu	$18, $3, 0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c03>
+88000ef8: 04 00 23 8e  	lw	$3, 0x4($17)
+88000efc: 1f 00 42 30  	andi	$2, $2, 0x1f <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c1f>
+88000f00: 40 28 02 00  	sll	$5, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000f04: 00 88 02 3c  	lui	$2, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000f08: 9c 19 42 24  	addiu	$2, $2, 0x199c <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb59c>
+88000f0c: 21 28 a2 00  	addu	$5, $5, $2
+88000f10: 05 00 05 24  	addiu	$5, $zero, 0x5 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c05>
+88000f14: 00 88 03 3c  	lui	$3, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88000f18: d8 19 63 24  	addiu	$3, $3, 0x19d8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb5d8>
+88000f1c: 21 18 43 00  	addu	$3, $2, $3
+88000f20: 21 18 40 00  	move	$3, $2
+88000f24: 20 00 02 24  	addiu	$2, $zero, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88000f28: 04 00 02 12  	beq	$16, $2, 0x88000f3c <_binary_utech_umcd_220_decoded_bin_start+0xf3c>
+88000f2c: ff ff 02 24  	addiu	$2, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000f30: 00 00 70 90  	lbu	$16, 0x0($3)
+88000f34: 00 00 b3 94  	lhu	$19, 0x0($5)
+88000f38: 21 03 00 0e  	jal	0x8000c84 <_binary_utech_umcd_220_decoded_bin_start+0xc84>
+88000f3c: 21 20 20 02  	move	$4, $17
+88000f40: 04 00 23 8e  	lw	$3, 0x4($17)
+88000f44: 21 10 62 02  	addu	$2, $19, $2
+88000f48: 21 18 70 00  	addu	$3, $3, $16
+88000f4c: 23 10 a2 02  	subu	$2, $21, $2
+88000f50: 01 00 02 24  	addiu	$2, $zero, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000f54: 04 10 02 02  	sllv	$2, $2, $16
+88000f58: ff ff 42 24  	addiu	$2, $2, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000f5c: 24 10 62 00  	and	$2, $3, $2
+88000f60: 01 00 94 26  	addiu	$20, $20, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000f64: 2a 20 97 02  	slt	$4, $20, $23
+88000f68: 00 00 43 a0  	sb	$3, 0x0($2)
+88000f6c: 01 00 a5 24  	addiu	$5, $5, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000f70: 04 00 23 ae  	sw	$3, 0x4($17)
+88000f74: 21 28 82 02  	addu	$5, $20, $2
+88000f78: 00 00 a3 90  	lbu	$3, 0x0($5)
+88000f7c: 21 10 b4 02  	addu	$2, $21, $20
+88000f80: 2a 10 97 02  	slt	$2, $20, $23
+88000f84: 93 03 00 0a  	j	0x8000e4c <_binary_utech_umcd_220_decoded_bin_start+0xe4c>
+88000f88: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000f8c: b2 03 00 0a  	j	0x8000ec8 <_binary_utech_umcd_220_decoded_bin_start+0xec8>
+88000f90: b4 ff 80 10  	beqz	$4, 0x88000e64 <_binary_utech_umcd_220_decoded_bin_start+0xe64>
+88000f94: ff ff 03 24  	addiu	$3, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000f98: ff ff 52 26  	addiu	$18, $18, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000f9c: f6 ff 40 1e  	bgtz	$18, 0x88000f78 <_binary_utech_umcd_220_decoded_bin_start+0xf78>
+88000fa0: 00 ff 65 24  	addiu	$5, $3, -0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9b00>
+88000fa4: 42 18 03 00  	srl	$3, $3, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88000fa8: c0 00 62 2c  	sltiu	$2, $3, 0xc0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9cc0>
+88000fac: 02 00 40 14  	bnez	$2, 0x88000fb8 <_binary_utech_umcd_220_decoded_bin_start+0xfb8>
+88000fb0: ff ff 03 24  	addiu	$3, $zero, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88000fb4: 95 03 00 0a  	j	0x8000e54 <_binary_utech_umcd_220_decoded_bin_start+0xe54>
+88000fb8: fd ff 03 24  	addiu	$3, $zero, -0x3 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bfd>
+88000fbc: 09 00 40 10  	beqz	$2, 0x88000fe4 <_binary_utech_umcd_220_decoded_bin_start+0xfe4>
+88000fc0: 08 00 42 24  	addiu	$2, $2, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+88000fc4: 04 00 22 8e  	lw	$2, 0x4($17)
+88000fc8: 88 03 00 0a  	j	0x8000e20 <_binary_utech_umcd_220_decoded_bin_start+0xe20>
+88000fcc: 09 00 42 24  	addiu	$2, $2, 0x9 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c09>
+88000fd0: d0 ff 65 24  	addiu	$5, $3, -0x30 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bd0>
+88000fd4: 58 00 65 24  	addiu	$5, $3, 0x58 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c58>
+88000fd8: 04 00 22 8e  	lw	$2, 0x4($17)
+88000fdc: 88 03 00 0a  	j	0x8000e20 <_binary_utech_umcd_220_decoded_bin_start+0xe20>
+88000fe0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000fe4: 28 00 1b 24  	addiu	$27, $zero, 0x28 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c28>
+88000fe8: 10 00 7a 13  	beq	$27, $26, 0x8800102c <_binary_utech_umcd_220_decoded_bin_start+0x102c>
+88000fec: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ff0: 00 68 1a 40  	mfc0	$26, $13, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ff4: 00 00 1b 24  	addiu	$27, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88000ff8: 7c 00 5a 33  	andi	$26, $26, 0x7c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c7c>
+88000ffc: 1b 00 7a 13  	beq	$27, $26, 0x8800106c <_binary_utech_umcd_220_decoded_bin_start+0x106c>
+88001000: 0a 00 7a 13  	beq	$27, $26, 0x8800102c <_binary_utech_umcd_220_decoded_bin_start+0x102c>
+88001004: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001008: 30 00 1b 24  	addiu	$27, $zero, 0x30 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c30>
+8800100c: 07 00 7a 13  	beq	$27, $26, 0x8800102c <_binary_utech_umcd_220_decoded_bin_start+0x102c>
+88001010: 24 00 1b 24  	addiu	$27, $zero, 0x24 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c24>
+88001014: 0d 00 7a 13  	beq	$27, $26, 0x8800104c <_binary_utech_umcd_220_decoded_bin_start+0x104c>
+88001018: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800101c: 2c 00 1b 24  	addiu	$27, $zero, 0x2c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c2c>
+88001020: 14 00 1b 24  	addiu	$27, $zero, 0x14 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c14>
+88001024: 01 00 7a 13  	beq	$27, $26, 0x8800102c <_binary_utech_umcd_220_decoded_bin_start+0x102c>
+88001028: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800102c: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001030: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001034: 10 00 1b 24  	addiu	$27, $zero, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+88001038: 04 00 7a 13  	beq	$27, $26, 0x8800104c <_binary_utech_umcd_220_decoded_bin_start+0x104c>
+8800103c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001040: 28 df 5a 27  	addiu	$26, $26, -0x20d8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7b28>
+88001044: 70 01 00 10  	b	0x88001608 <_binary_utech_umcd_220_decoded_bin_start+0x1608>
+88001048: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800104c: 00 68 1a 40  	mfc0	$26, $13, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001050: 68 df 5a 27  	addiu	$26, $26, -0x2098 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7b68>
+88001054: 74 01 00 10  	b	0x88001628 <_binary_utech_umcd_220_decoded_bin_start+0x1628>
+88001058: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800105c: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001060: 00 08 5b 33  	andi	$27, $26, 0x800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda400>
+88001064: 82 00 60 17  	bnez	$27, 0x88001270 <_binary_utech_umcd_220_decoded_bin_start+0x1270>
+88001068: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800106c: 00 10 5b 33  	andi	$27, $26, 0x1000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac00>
+88001070: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001074: 00 04 5b 33  	andi	$27, $26, 0x400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda000>
+88001078: 3a 00 60 17  	bnez	$27, 0x88001164 <_binary_utech_umcd_220_decoded_bin_start+0x1164>
+		...
+88001084: 00 40 5b 33  	andi	$27, $26, 0x4000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddc00>
+88001088: 20 00 60 17  	bnez	$27, 0x8800110c <_binary_utech_umcd_220_decoded_bin_start+0x110c>
+8800108c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001090: 1c 00 60 17  	bnez	$27, 0x88001104 <_binary_utech_umcd_220_decoded_bin_start+0x1104>
+88001094: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001098: 00 20 5b 33  	andi	$27, $26, 0x2000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdbc00>
+8800109c: 1e 00 60 17  	bnez	$27, 0x88001118 <_binary_utech_umcd_220_decoded_bin_start+0x1118>
+880010a0: 06 00 60 17  	bnez	$27, 0x880010bc <_binary_utech_umcd_220_decoded_bin_start+0x10bc>
+880010a4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010a8: 00 02 5b 33  	andi	$27, $26, 0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9e00>
+880010ac: 08 00 60 17  	bnez	$27, 0x880010d0 <_binary_utech_umcd_220_decoded_bin_start+0x10d0>
+880010b0: 00 80 5b 33  	andi	$27, $26, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+880010b4: 22 00 60 17  	bnez	$27, 0x88001140 <_binary_utech_umcd_220_decoded_bin_start+0x1140>
+880010b8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010bc: 00 01 5b 33  	andi	$27, $26, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+880010c0: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880010c4: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+880010c8: fa 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+		...
+880010d4: 1f 00 00 10  	b	0x88001154 <_binary_utech_umcd_220_decoded_bin_start+0x1154>
+880010d8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010dc: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010e0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010e4: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010e8: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880010ec: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+880010f0: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880010f4: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880010f8: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+880010fc: f5 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001100: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+88001104: eb 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001108: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800110c: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001110: f0 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001114: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001118: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800111c: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001120: 00 00 1a 24  	addiu	$26, $zero, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001124: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001128: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800112c: e1 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001130: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001134: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+88001138: e6 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+8800113c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001140: 10 00 00 42  	<unknown>
+88001144: fe bf 1a 3c  	lui	$26, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001148: 00 80 5a 37  	ori	$26, $26, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800114c: 08 01 5b 8f  	lw	$27, 0x108($26)
+88001150: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001154: 00 70 1a 40  	mfc0	$26, $14, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001158: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800115c: 08 00 40 03  	jr	$26
+88001160: 74 00 40 17  	bnez	$26, 0x88001334 <_binary_utech_umcd_220_decoded_bin_start+0x1334>
+88001164: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001168: 02 00 7a 33  	andi	$26, $27, 0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c02>
+8800116c: a1 00 40 17  	bnez	$26, 0x880013f4 <_binary_utech_umcd_220_decoded_bin_start+0x13f4>
+88001170: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001174: f7 ff 60 13  	beqz	$27, 0x88001154 <_binary_utech_umcd_220_decoded_bin_start+0x1154>
+88001178: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800117c: 00 04 7a 33  	andi	$26, $27, 0x400 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda000>
+88001180: 00 08 7a 33  	andi	$26, $27, 0x800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda400>
+88001184: 73 00 40 17  	bnez	$26, 0x88001354 <_binary_utech_umcd_220_decoded_bin_start+0x1354>
+88001188: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800118c: 00 02 7a 33  	andi	$26, $27, 0x200 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9e00>
+88001190: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001194: 00 80 7a 33  	andi	$26, $27, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88001198: 86 00 40 17  	bnez	$26, 0x880013b4 <_binary_utech_umcd_220_decoded_bin_start+0x13b4>
+		...
+880011a4: 00 20 7a 33  	andi	$26, $27, 0x2000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdbc00>
+880011a8: 76 00 40 17  	bnez	$26, 0x88001384 <_binary_utech_umcd_220_decoded_bin_start+0x1384>
+880011ac: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011b0: 6c 00 40 17  	bnez	$26, 0x88001364 <_binary_utech_umcd_220_decoded_bin_start+0x1364>
+880011b4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011b8: 00 10 7a 33  	andi	$26, $27, 0x1000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac00>
+880011bc: 71 00 40 17  	bnez	$26, 0x88001384 <_binary_utech_umcd_220_decoded_bin_start+0x1384>
+880011c0: 88 00 40 17  	bnez	$26, 0x880013e4 <_binary_utech_umcd_220_decoded_bin_start+0x13e4>
+880011c4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011c8: 08 00 7a 33  	andi	$26, $27, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+880011cc: 81 00 40 17  	bnez	$26, 0x880013d4 <_binary_utech_umcd_220_decoded_bin_start+0x13d4>
+880011d0: 00 01 7a 33  	andi	$26, $27, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+880011d4: 6f 00 40 17  	bnez	$26, 0x88001394 <_binary_utech_umcd_220_decoded_bin_start+0x1394>
+880011d8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011dc: 04 00 7a 33  	andi	$26, $27, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880011e0: 01 00 7a 33  	andi	$26, $27, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880011e4: 87 00 40 17  	bnez	$26, 0x88001404 <_binary_utech_umcd_220_decoded_bin_start+0x1404>
+880011e8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011ec: 40 00 7a 33  	andi	$26, $27, 0x40 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c40>
+880011f0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880011f4: 10 00 7a 33  	andi	$26, $27, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+880011f8: 7a 00 40 17  	bnez	$26, 0x880013e4 <_binary_utech_umcd_220_decoded_bin_start+0x13e4>
+		...
+88001204: 20 00 7a 33  	andi	$26, $27, 0x20 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c20>
+88001208: 11 00 40 17  	bnez	$26, 0x88001250 <_binary_utech_umcd_220_decoded_bin_start+0x1250>
+8800120c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001210: 6c 00 40 17  	bnez	$26, 0x880013c4 <_binary_utech_umcd_220_decoded_bin_start+0x13c4>
+88001214: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001218: 80 00 7a 33  	andi	$26, $27, 0x80 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c80>
+8800121c: 6d 00 40 17  	bnez	$26, 0x880013d4 <_binary_utech_umcd_220_decoded_bin_start+0x13d4>
+88001220: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001224: e8 df 5a 27  	addiu	$26, $26, -0x2018 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7be8>
+88001228: f7 00 00 10  	b	0x88001608 <_binary_utech_umcd_220_decoded_bin_start+0x1608>
+8800122c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001230: fe bf 1a 3c  	lui	$26, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001234: 00 80 5a 37  	ori	$26, $26, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88001238: c6 ff 00 10  	b	0x88001154 <_binary_utech_umcd_220_decoded_bin_start+0x1154>
+8800123c: 04 01 5b af  	sw	$27, 0x104($26)
+88001240: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001244: a8 df 5a 27  	addiu	$26, $26, -0x2058 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7ba8>
+88001248: ef 00 00 10  	b	0x88001608 <_binary_utech_umcd_220_decoded_bin_start+0x1608>
+8800124c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001250: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001254: c8 df 5a 27  	addiu	$26, $26, -0x2038 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7bc8>
+88001258: f3 00 00 10  	b	0x88001628 <_binary_utech_umcd_220_decoded_bin_start+0x1628>
+8800125c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001260: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001264: 48 df 5a 27  	addiu	$26, $26, -0x20b8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7b48>
+88001268: e7 00 00 10  	b	0x88001608 <_binary_utech_umcd_220_decoded_bin_start+0x1608>
+8800126c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001270: 1c 80 1a 3c  	lui	$26, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001274: 88 df 5a 27  	addiu	$26, $26, -0x2078 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd7b88>
+88001278: eb 00 00 10  	b	0x88001628 <_binary_utech_umcd_220_decoded_bin_start+0x1628>
+8800127c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001280: ac ff 60 13  	beqz	$27, 0x88001134 <_binary_utech_umcd_220_decoded_bin_start+0x1134>
+88001284: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001288: 00 08 7a 33  	andi	$26, $27, 0x800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffda400>
+8800128c: 71 00 40 17  	bnez	$26, 0x88001454 <_binary_utech_umcd_220_decoded_bin_start+0x1454>
+88001290: fe bf 1a 3c  	lui	$26, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001294: 00 80 5a 37  	ori	$26, $26, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88001298: 20 01 5b 8f  	lw	$27, 0x120($26)
+8800129c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012a0: 00 20 7a 33  	andi	$26, $27, 0x2000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdbc00>
+880012a4: 63 00 40 17  	bnez	$26, 0x88001434 <_binary_utech_umcd_220_decoded_bin_start+0x1434>
+880012a8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012ac: 00 40 7a 33  	andi	$26, $27, 0x4000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddc00>
+880012b0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012b4: 00 10 7a 33  	andi	$26, $27, 0x1000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdac00>
+880012b8: 6a 00 40 17  	bnez	$26, 0x88001464 <_binary_utech_umcd_220_decoded_bin_start+0x1464>
+		...
+880012c4: 10 00 7a 33  	andi	$26, $27, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+880012c8: e5 ff 40 17  	bnez	$26, 0x88001260 <_binary_utech_umcd_220_decoded_bin_start+0x1260>
+880012cc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012d0: 5c 00 40 17  	bnez	$26, 0x88001444 <_binary_utech_umcd_220_decoded_bin_start+0x1444>
+880012d4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012d8: 00 80 7a 33  	andi	$26, $27, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+880012dc: 55 00 40 17  	bnez	$26, 0x88001434 <_binary_utech_umcd_220_decoded_bin_start+0x1434>
+880012e0: 64 00 40 17  	bnez	$26, 0x88001474 <_binary_utech_umcd_220_decoded_bin_start+0x1474>
+880012e4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012e8: 02 00 7a 33  	andi	$26, $27, 0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c02>
+880012ec: 65 00 40 17  	bnez	$26, 0x88001484 <_binary_utech_umcd_220_decoded_bin_start+0x1484>
+880012f0: 08 00 7a 33  	andi	$26, $27, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+880012f4: 63 00 40 17  	bnez	$26, 0x88001484 <_binary_utech_umcd_220_decoded_bin_start+0x1484>
+880012f8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880012fc: 04 00 7a 33  	andi	$26, $27, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88001300: 00 01 7a 33  	andi	$26, $27, 0x100 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9d00>
+88001304: d2 ff 40 17  	bnez	$26, 0x88001250 <_binary_utech_umcd_220_decoded_bin_start+0x1250>
+88001308: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800130c: 40 00 7a 33  	andi	$26, $27, 0x40 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c40>
+88001310: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001314: 01 00 7a 33  	andi	$26, $27, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+88001318: 66 00 40 17  	bnez	$26, 0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+		...
+88001324: fe bf 1a 3c  	lui	$26, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001328: 00 80 5a 37  	ori	$26, $26, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800132c: 81 ff 00 10  	b	0x88001134 <_binary_utech_umcd_220_decoded_bin_start+0x1134>
+88001330: 64 00 40 17  	bnez	$26, 0x880014c4 <_binary_utech_umcd_220_decoded_bin_start+0x14c4>
+88001334: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001338: 80 00 7a 33  	andi	$26, $27, 0x80 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c80>
+8800133c: c8 ff 40 17  	bnez	$26, 0x88001260 <_binary_utech_umcd_220_decoded_bin_start+0x1260>
+88001340: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001344: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001348: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800134c: 59 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001350: 1c 01 5b af  	sw	$27, 0x11c($26)
+88001354: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001358: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800135c: 5d 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001360: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001364: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001368: cc f0 7b 27  	addiu	$27, $27, -0xf34 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8ccc>
+8800136c: 51 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001370: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001374: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001378: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800137c: 55 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001380: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001384: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001388: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800138c: 49 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001390: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001394: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001398: d8 e5 7b 27  	addiu	$27, $27, -0x1a28 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd81d8>
+8800139c: 4d 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+880013a0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013a4: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+880013a8: f8 40 7b 27  	addiu	$27, $27, 0x40f8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddcf8>
+880013ac: 41 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+880013b0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013b4: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880013b8: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+880013bc: 45 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+880013c0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013c4: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+880013c8: 7c a5 7b 27  	addiu	$27, $27, -0x5a84 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd417c>
+880013cc: 39 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+880013d0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013d4: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+880013d8: 04 41 7b 27  	addiu	$27, $27, 0x4104 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddd04>
+880013dc: 3d 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+880013e0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013e4: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+880013e8: 24 9d 7b 27  	addiu	$27, $27, -0x62dc <_binary_utech_umcd_220_decoded_bin_size+0x7ffd3924>
+880013ec: 31 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+880013f0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880013f4: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+880013f8: ac a2 7b 27  	addiu	$27, $27, -0x5d54 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd3eac>
+880013fc: 35 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001400: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001404: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001408: c0 ab 7b 27  	addiu	$27, $27, -0x5440 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd47c0>
+8800140c: 29 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001410: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001414: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+88001418: c0 9c 7b 27  	addiu	$27, $27, -0x6340 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd38c0>
+8800141c: 2d 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001420: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001424: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+88001428: e8 40 7b 27  	addiu	$27, $27, 0x40e8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddce8>
+8800142c: 21 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001430: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001434: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+88001438: f0 40 7b 27  	addiu	$27, $27, 0x40f0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddcf0>
+8800143c: 25 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001440: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001444: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+88001448: d8 40 7b 27  	addiu	$27, $27, 0x40d8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddcd8>
+8800144c: 19 00 00 10  	b	0x880014b4 <_binary_utech_umcd_220_decoded_bin_start+0x14b4>
+88001450: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001454: 1e 80 1b 3c  	lui	$27, 0x801e <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1e>
+88001458: e0 40 7b 27  	addiu	$27, $27, 0x40e0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffddce0>
+8800145c: 1d 00 00 10  	b	0x880014d4 <_binary_utech_umcd_220_decoded_bin_start+0x14d4>
+88001460: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001464: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001468: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800146c: 48 00 00 10  	b	0x88001590 <_binary_utech_umcd_220_decoded_bin_start+0x1590>
+88001470: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001474: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001478: fc f0 7b 27  	addiu	$27, $27, -0xf04 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cfc>
+8800147c: 4c 00 00 10  	b	0x880015b0 <_binary_utech_umcd_220_decoded_bin_start+0x15b0>
+88001480: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001484: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001488: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800148c: 40 00 00 10  	b	0x88001590 <_binary_utech_umcd_220_decoded_bin_start+0x1590>
+88001490: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001494: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+88001498: f4 f0 7b 27  	addiu	$27, $27, -0xf0c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cf4>
+8800149c: 44 00 00 10  	b	0x880015b0 <_binary_utech_umcd_220_decoded_bin_start+0x15b0>
+880014a0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880014a4: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880014a8: 04 f1 7b 27  	addiu	$27, $27, -0xefc <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8d04>
+880014ac: 38 00 00 10  	b	0x88001590 <_binary_utech_umcd_220_decoded_bin_start+0x1590>
+880014b0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880014b4: 1c 80 1b 3c  	lui	$27, 0x801c <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c1c>
+880014b8: d4 f0 7b 27  	addiu	$27, $27, -0xf2c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd8cd4>
+880014bc: 3c 00 00 10  	b	0x880015b0 <_binary_utech_umcd_220_decoded_bin_start+0x15b0>
+880014c0: 0c 00 a3 af  	sw	$3, 0xc($sp)
+880014c4: 00 70 02 40  	mfc0	$2, $14, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880014c8: 10 00 a4 af  	sw	$4, 0x10($sp)
+880014cc: 14 00 a5 af  	sw	$5, 0x14($sp)
+880014d0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880014d4: a8 ff bd 27  	addiu	$sp, $sp, -0x58 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9ba8>
+880014d8: 04 00 a1 af  	sw	$1, 0x4($sp)
+880014dc: 08 00 a2 af  	sw	$2, 0x8($sp)
+880014e0: 28 00 aa af  	sw	$10, 0x28($sp)
+880014e4: 2c 00 ab af  	sw	$11, 0x2c($sp)
+880014e8: 30 00 ac af  	sw	$12, 0x30($sp)
+880014ec: 34 00 ad af  	sw	$13, 0x34($sp)
+880014f0: 18 00 a6 af  	sw	$6, 0x18($sp)
+880014f4: 1c 00 a7 af  	sw	$7, 0x1c($sp)
+880014f8: 20 00 a8 af  	sw	$8, 0x20($sp)
+880014fc: 24 00 a9 af  	sw	$9, 0x24($sp)
+88001500: 48 00 b6 af  	sw	$22, 0x48($sp)
+88001504: 4c 00 bc af  	sw	$gp, 0x4c($sp)
+88001508: 50 00 bf af  	sw	$ra, 0x50($sp)
+8800150c: 54 00 a2 af  	sw	$2, 0x54($sp)
+88001510: 38 00 ae af  	sw	$14, 0x38($sp)
+88001514: 3c 00 af af  	sw	$15, 0x3c($sp)
+88001518: 40 00 b8 af  	sw	$24, 0x40($sp)
+8800151c: 44 00 b9 af  	sw	$25, 0x44($sp)
+88001520: 04 01 c2 8e  	lw	$2, 0x104($22)
+88001524: 04 01 da ae  	sw	$26, 0x104($22)
+88001528: 09 f8 60 03  	jalr	$27
+8800152c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001530: 00 88 1c 3c  	lui	$gp, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+88001534: ec 16 9c 8f  	lw	$gp, 0x16ec($gp)
+88001538: fe bf 16 3c  	lui	$22, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+8800153c: 00 80 d6 36  	ori	$22, $22, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+88001540: 14 00 a5 8f  	lw	$5, 0x14($sp)
+88001544: 18 00 a6 8f  	lw	$6, 0x18($sp)
+88001548: 1c 00 a7 8f  	lw	$7, 0x1c($sp)
+8800154c: 20 00 a8 8f  	lw	$8, 0x20($sp)
+88001550: 04 00 a1 8f  	lw	$1, 0x4($sp)
+88001554: 08 00 a2 8f  	lw	$2, 0x8($sp)
+88001558: 0c 00 a3 8f  	lw	$3, 0xc($sp)
+8800155c: 10 00 a4 8f  	lw	$4, 0x10($sp)
+88001560: 34 00 ad 8f  	lw	$13, 0x34($sp)
+88001564: 38 00 ae 8f  	lw	$14, 0x38($sp)
+88001568: 3c 00 af 8f  	lw	$15, 0x3c($sp)
+8800156c: 40 00 b8 8f  	lw	$24, 0x40($sp)
+88001570: 24 00 a9 8f  	lw	$9, 0x24($sp)
+88001574: 28 00 aa 8f  	lw	$10, 0x28($sp)
+88001578: 2c 00 ab 8f  	lw	$11, 0x2c($sp)
+8800157c: 30 00 ac 8f  	lw	$12, 0x30($sp)
+88001580: 54 00 bb 8f  	lw	$27, 0x54($sp)
+88001584: 58 00 bd 27  	addiu	$sp, $sp, 0x58 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c58>
+88001588: 08 00 60 03  	jr	$27
+8800158c: 10 00 00 42  	<unknown>
+88001590: 44 00 b9 8f  	lw	$25, 0x44($sp)
+88001594: 48 00 b6 8f  	lw	$22, 0x48($sp)
+88001598: 4c 00 bc 8f  	lw	$gp, 0x4c($sp)
+8800159c: 50 00 bf 8f  	lw	$ra, 0x50($sp)
+880015a0: 00 70 02 40  	mfc0	$2, $14, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880015a4: 10 00 a4 af  	sw	$4, 0x10($sp)
+880015a8: 14 00 a5 af  	sw	$5, 0x14($sp)
+880015ac: 18 00 a6 af  	sw	$6, 0x18($sp)
+880015b0: a8 ff bd 27  	addiu	$sp, $sp, -0x58 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9ba8>
+880015b4: 04 00 a1 af  	sw	$1, 0x4($sp)
+880015b8: 08 00 a2 af  	sw	$2, 0x8($sp)
+880015bc: 0c 00 a3 af  	sw	$3, 0xc($sp)
+880015c0: 2c 00 ab af  	sw	$11, 0x2c($sp)
+880015c4: 30 00 ac af  	sw	$12, 0x30($sp)
+880015c8: 34 00 ad af  	sw	$13, 0x34($sp)
+880015cc: 38 00 ae af  	sw	$14, 0x38($sp)
+880015d0: 1c 00 a7 af  	sw	$7, 0x1c($sp)
+880015d4: 20 00 a8 af  	sw	$8, 0x20($sp)
+880015d8: 24 00 a9 af  	sw	$9, 0x24($sp)
+880015dc: 28 00 aa af  	sw	$10, 0x28($sp)
+880015e0: 4c 00 bc af  	sw	$gp, 0x4c($sp)
+880015e4: 50 00 bf af  	sw	$ra, 0x50($sp)
+880015e8: 54 00 a2 af  	sw	$2, 0x54($sp)
+880015ec: 00 88 1c 3c  	lui	$gp, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+880015f0: 3c 00 af af  	sw	$15, 0x3c($sp)
+880015f4: 40 00 b8 af  	sw	$24, 0x40($sp)
+880015f8: 44 00 b9 af  	sw	$25, 0x44($sp)
+880015fc: 48 00 b6 af  	sw	$22, 0x48($sp)
+88001600: c9 ff 00 10  	b	0x88001528 <_binary_utech_umcd_220_decoded_bin_start+0x1528>
+88001604: 1c 01 da ae  	sw	$26, 0x11c($22)
+88001608: 00 88 1c 3c  	lui	$gp, 0x8800 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe2400>
+8800160c: ec 16 9c 8f  	lw	$gp, 0x16ec($gp)
+88001610: ec 16 9c 8f  	lw	$gp, 0x16ec($gp)
+88001614: fe bf 16 3c  	lui	$22, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001618: 00 80 d6 36  	ori	$22, $22, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800161c: 1c 01 c2 8e  	lw	$2, 0x11c($22)
+88001620: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001624: 32 00 02 24  	addiu	$2, $zero, 0x32 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c32>
+88001628: ff ff 40 14  	bnez	$2, 0x88001628 <_binary_utech_umcd_220_decoded_bin_start+0x1628>
+8800162c: ff ff 42 24  	addiu	$2, $2, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88001630: fe bf 16 3c  	lui	$22, 0xbffe <_binary_utech_umcd_220_decoded_bin_size+0x7ffe5bfe>
+88001634: 09 f8 40 03  	jalr	$26
+88001638: 00 80 d6 36  	ori	$22, $22, 0x8000 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1c00>
+8800163c: 07 00 80 10  	beqz	$4, 0x8800165c <_binary_utech_umcd_220_decoded_bin_start+0x165c>
+88001640: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001644: 09 00 80 10  	beqz	$4, 0x8800166c <_binary_utech_umcd_220_decoded_bin_start+0x166c>
+88001648: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800164c: 76 69 02 24  	addiu	$2, $zero, 0x6976 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe0576>
+88001650: ff ff 84 24  	addiu	$4, $4, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88001654: fb ff 80 14  	bnez	$4, 0x88001644 <_binary_utech_umcd_220_decoded_bin_start+0x1644>
+88001658: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800165c: 08 00 e0 03  	jr	$ra
+88001660: ff ff 84 24  	addiu	$4, $4, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88001664: f9 ff 80 14  	bnez	$4, 0x8800164c <_binary_utech_umcd_220_decoded_bin_start+0x164c>
+88001668: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800166c: 08 00 e0 03  	jr	$ra
+88001670: ff ff 42 24  	addiu	$2, $2, -0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bff>
+88001674: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001678: fd ff 40 14  	bnez	$2, 0x88001670 <_binary_utech_umcd_220_decoded_bin_start+0x1670>
+8800167c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001680: 00 ff 09 31  	andi	$9, $8, 0xff00 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe9b00>
+88001684: 26 40 09 01  	xor	$8, $8, $9
+88001688: 25 40 04 01  	or	$8, $8, $4
+8800168c: 00 60 88 40  	mtc0	$8, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001690: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001694: 00 60 08 40  	mfc0	$8, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001698: ff 00 84 30  	andi	$4, $4, 0xff <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9cff>
+8800169c: 00 22 04 00  	sll	$4, $4, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+880016a0: 02 12 02 00  	srl	$2, $2, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+880016a4: 08 00 e0 03  	jr	$ra
+880016a8: ff 00 42 30  	andi	$2, $2, 0xff <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9cff>
+880016ac: 07 00 80 10  	beqz	$4, 0x880016cc <_binary_utech_umcd_220_decoded_bin_start+0x16cc>
+880016b0: 08 00 e0 03  	jr	$ra
+880016b4: 02 12 09 00  	srl	$2, $9, 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+880016b8: 00 60 02 40  	mfc0	$2, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016bc: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016c0: 00 60 84 40  	mtc0	$4, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016c4: 08 00 e0 03  	jr	$ra
+880016c8: 01 00 42 30  	andi	$2, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880016cc: 00 60 02 40  	mfc0	$2, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016d0: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016d4: 00 60 02 40  	mfc0	$2, $12, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016d8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880016dc: 01 00 44 34  	ori	$4, $2, 0x1 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c01>
+880016e0: 40 02 00 88  	lwl	$zero, 0x240($zero)
+880016e4: 82 74 02 24  	addiu	$2, $zero, 0x7482 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1082>
+880016e8: b0 00 c2 ae  	sw	$2, 0xb0($22)
+880016ec: 00 ab 02 34  	ori	$2, $zero, 0xab00 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe4700>
+880016f0: fe ff 04 24  	addiu	$4, $zero, -0x2 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9bfe>
+880016f4: fa ff 00 10  	b	0x880016e0 <_binary_utech_umcd_220_decoded_bin_start+0x16e0>
+880016f8: 24 20 82 00  	and	$4, $4, $2
+880016fc: c8 24 00 80  	lb	$zero, 0x24c8($zero)
+88001700: 08 00 e0 03  	jr	$ra
+88001704: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001708: 04 00 80 14  	bnez	$4, 0x8800171c <_binary_utech_umcd_220_decoded_bin_start+0x171c>
+8800170c: 4b 4a 02 24  	addiu	$2, $zero, 0x4a4b <_binary_utech_umcd_220_decoded_bin_size+0x7ffde64b>
+88001710: b0 00 c2 ae  	sw	$2, 0xb0($22)
+88001714: 01 ab 02 34  	ori	$2, $zero, 0xab01 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe4701>
+88001718: b4 00 c4 ae  	sw	$4, 0xb4($22)
+8800171c: b0 00 c2 ae  	sw	$2, 0xb0($22)
+88001720: 08 00 e0 03  	jr	$ra
+		...
+88001730: 82 74 02 24  	addiu	$2, $zero, 0x7482 <_binary_utech_umcd_220_decoded_bin_size+0x7ffe1082>
+88001734: b0 00 c2 ae  	sw	$2, 0xb0($22)
+88001738: 77 38 02 24  	addiu	$2, $zero, 0x3877 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdd477>
+8800173c: b0 00 c2 ae  	sw	$2, 0xb0($22)
+88001740: 20 ad 1a 80  	lb	$26, -0x52e0($zero)
+88001744: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001748: d4 f4 1a 80  	lb	$26, -0xb2c($zero)
+8800174c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001750: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001754: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001758: ac e9 1a 80  	lb	$26, -0x1654($zero)
+8800175c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001760: d4 f4 1a 80  	lb	$26, -0xb2c($zero)
+88001764: 20 ad 1a 80  	lb	$26, -0x52e0($zero)
+88001768: 30 4b 1b 80  	lb	$27, 0x4b30($zero)
+8800176c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001770: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001774: 20 ad 1a 80  	lb	$26, -0x52e0($zero)
+88001778: ac e9 1a 80  	lb	$26, -0x1654($zero)
+8800177c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001780: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001784: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001788: ac e9 1a 80  	lb	$26, -0x1654($zero)
+8800178c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001790: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001794: ac e9 1a 80  	lb	$26, -0x1654($zero)
+88001798: ac e9 1a 80  	lb	$26, -0x1654($zero)
+8800179c: ac e9 1a 80  	lb	$26, -0x1654($zero)
+880017a0: 59 5b 63 62  	<unknown>
+880017a4: 61 5a 48 49  	<unknown>
+880017a8: 4b 53 52 51  	beql	$10, $18, 0x880164d8 <_binary_utech_umcd_220_decoded_bin_start+0x164d8>
+880017ac: 4a 3c 3d 3f  	<unknown>
+880017b0: ac e9 1a 80  	lb	$26, -0x1654($zero)
+880017b4: ac e9 1a 80  	lb	$26, -0x1654($zero)
+880017b8: 68 69 6b 73  	<unknown>
+880017bc: 72 71 6a 58  	<unknown>
+880017c0: 21 1a 00 00  	<unknown>
+		...
+880017d0: 43 42 41 3e  	<unknown>
+880017d4: 28 29 2b 33  	andi	$11, $25, 0x2928 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc528>
+880017d8: 32 31 2a 18  	<unknown>
+880017dc: 19 1b 23 22  	addi	$3, $17, 0x1b19 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdb719>
+		...
+88001800: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+88001804: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+88001808: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+8800180c: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+		...
+88001818: 40 42 00 80  	lb	$zero, 0x4240($zero)
+8800181c: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+88001820: 8c 71 1d 80  	lb	$sp, 0x718c($zero)
+88001824: 1c 78 1d 80  	lb	$sp, 0x781c($zero)
+88001828: f8 0a 00 88  	lwl	$zero, 0xaf8($zero)
+8800182c: 20 f5 1b 80  	lb	$27, -0xae0($zero)
+88001830: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+88001834: f0 0a 00 88  	lwl	$zero, 0xaf0($zero)
+88001838: fc 6e 1d 80  	lb	$sp, 0x6efc($zero)
+8800183c: 94 72 1d 80  	lb	$sp, 0x7294($zero)
+		...
+88001848: 10 d8 1b 80  	lb	$27, -0x27f0($zero)
+8800184c: 00 00 01 00  	sll	$zero, $1, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001850: 00 0b 00 88  	lwl	$zero, 0xb00($zero)
+88001854: 00 01 00 00  	sll	$zero, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+		...
+88001864: 55 55 aa aa  	swl	$10, 0x5555($21)
+88001868: 00 08 74 01  	<unknown>
+8800186c: ff ff ff ff  	<unknown>
+		...
+88001884: 01 00 00 00  	movf	$zero, $zero, $fcc0
+		...
+88001890: 40 32 00 80  	lb	$zero, 0x3240($zero)
+		...
+880018a0: f4 01 b8 0b  	j	0xee007d0 <_binary_utech_umcd_220_decoded_bin_end+0x6dda3d0>
+880018a4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880018a8: ff ff 00 00  	<unknown>
+880018ac: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880018b0: 00 8c 01 80  	lb	$1, -0x7400($zero)
+880018b4: 40 32 00 80  	lb	$zero, 0x3240($zero)
+880018b8: 00 00 a0 8c  	lw	$zero, 0x0($5)
+880018bc: 00 01 00 00  	sll	$zero, $zero, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+880018c0: 01 00 00 00  	movf	$zero, $zero, $fcc0
+880018c4: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880018c8: ff 00 00 00  	<unknown>
+		...
+880018dc: 00 00 01 01  	<unknown>
+880018e0: 00 44 01 00  	sll	$8, $1, 0x10 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c10>
+		...
+880018ec: 00 00 00 01  	<unknown>
+880018f0: 00 00 00 01  	<unknown>
+880018f4: 00 00 00 04  	bltz	$zero, 0x880018f8 <_binary_utech_umcd_220_decoded_bin_start+0x18f8>
+		...
+88001900: 00 00 90 03  	<unknown>
+88001904: 00 01 03 00  	sll	$zero, $3, 0x4 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c04>
+88001908: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800190c: ff 00 00 00  	<unknown>
+		...
+88001918: 00 10 0d 00  	sll	$2, $13, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800191c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001920: 04 04 04 04  	<unknown>
+88001924: 0f 02 03 01  	sync 0x8 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c08>
+88001928: 01 04 08 0f  	jal	0xc201004 <_binary_utech_umcd_220_decoded_bin_end+0x41dac04>
+8800192c: 0f 0f 00 00  	sync 0x1c <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c1c>
+		...
+88001940: 10 20 30 40  	<unknown>
+88001944: 50 60 70 80  	lb	$16, 0x6050($3)
+88001948: 90 a0 00 00  	<unknown>
+8800194c: 00 01 02 03  	<unknown>
+88001950: 10 14 13 93  	lbu	$19, 0x1410($24)
+88001954: 12 52 92 d2  	<unknown>
+88001958: 11 32 51 71  	<unknown>
+8800195c: 91 b1 d1 01  	<unknown>
+88001960: 40 50 60 70  	<unknown>
+88001964: 80 a0 c0 e0  	sc	$zero, -0x5f80($6)
+88001968: ff 00 00 00  	<unknown>
+8800196c: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001970: 04 05 06 07  	<unknown>
+88001974: 08 0a 0c 0e  	jal	0x8302820 <_binary_utech_umcd_220_decoded_bin_end+0x2dc420>
+88001978: 10 14 18 1c  	<unknown>
+8800197c: 20 28 30 38  	xori	$16, $1, 0x2820 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdc420>
+88001980: 04 04 04 04  	<unknown>
+88001984: 05 05 05 05  	<unknown>
+88001988: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+8800198c: 01 00 02 00  	<unknown>
+88001990: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+88001994: 01 01 01 01  	<unknown>
+88001998: 02 02 02 02  	<unknown>
+8800199c: 03 03 03 03  	<unknown>
+880019a0: 21 00 31 00  	addu	$zero, $1, $17
+880019a4: 41 00 61 00  	<unknown>
+880019a8: 81 00 c1 00  	<unknown>
+880019ac: 01 01 81 01  	<unknown>
+880019b0: 03 00 04 00  	sra	$zero, $4, 0x0 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880019b4: 05 00 07 00  	<unknown>
+880019b8: 09 00 0d 00  	<unknown>
+880019bc: 11 00 19 00  	<unknown>
+880019c0: 01 20 01 30  	andi	$1, $zero, 0x2001 <_binary_utech_umcd_220_decoded_bin_size+0x7ffdbc01>
+880019c4: 01 40 01 60  	<unknown>
+880019c8: 00 00 00 00  	nop <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c00>
+880019cc: 01 01 02 02  	<unknown>
+880019d0: 01 02 01 03  	<unknown>
+880019d4: 01 04 01 06  	bgez	$16, 0x880029dc <_binary_utech_umcd_220_decoded_bin_start+0x29dc>
+880019d8: 01 08 01 0c  	jal	0x42004 <_binary_utech_umcd_220_decoded_bin_size+0x8001bc04>
+880019dc: 01 10 01 18  	<unknown>
+880019e0: 0b 0b 0c 0c  	jal	0x302c2c <_binary_utech_umcd_220_decoded_bin_size+0x802dc82c>
+880019e4: 0d 0d 00 00  	break	0x0, 0x34 <_binary_utech_umcd_220_decoded_bin_size+0x7ffd9c34>
+		...
+880019f0: 03 03 04 04  	<unknown>
+880019f4: 05 05 06 06  	<unknown>
+880019f8: 07 07 08 08  	j	0x201c1c <_binary_utech_umcd_220_decoded_bin_size+0x801db81c>
+880019fc: 09 09 0a 0a  	j	0x8282424 <_binary_utech_umcd_220_decoded_bin_end+0x25c024>

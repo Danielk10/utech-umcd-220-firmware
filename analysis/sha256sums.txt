@@ -1,0 +1,2 @@
+982ef0290771a334159f834354220bc75e0ae66ca9236dbdee2146d7262f8cb3  firmware/utech_umcd-220_decoded_0x26400.bin
+7c82a370b0a9c9eb9a0fb112b571a8eea3dbb5d6cbde07e95c3febfdc319b3a4  firmware/utech_umcd-220_gd25q80_1MiB.bin

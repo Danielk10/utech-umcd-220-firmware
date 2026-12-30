@@ -1,0 +1,197 @@
+{
+  "device": {
+    "model": "UTECH UMCD-220",
+    "type": "sistema de audio con CD / radio-CD",
+    "cpu": "Sunplus MIPS32 little-endian (modelo exacto no identificado en el volcado)",
+    "flash": {
+      "part": "GigaDevice GD25Q80",
+      "type": "SPI NOR",
+      "capacity_bits": 8388608,
+      "capacity_bytes": 1048576,
+      "capacity_hex": "0x100000",
+      "page_size": 256,
+      "sector_size": 4096,
+      "sector_count": 256
+    },
+    "ram": "base 0x80000000; codigo referencia 0x801Axxxx-0x801Dxxxx",
+    "flash_aliases": {
+      "linked_base": "0x08000000",
+      "kseg0_alias": "0x88000000",
+      "kseg1_alias": "0xA8000000"
+    }
+  },
+  "files": {
+    "raw": {
+      "path": "firmware/utech_umcd-220_gd25q80_1MiB.bin",
+      "bytes": 1048576,
+      "bytes_hex": "0x100000",
+      "sha256": "7c82a370b0a9c9eb9a0fb112b571a8eea3dbb5d6cbde07e95c3febfdc319b3a4",
+      "md5": "751d2302731e0694a2b4b90e8cca56e7",
+      "crc32": "4060ea81",
+      "adler32": "aa00b43a",
+      "entropy_bits_per_byte": 1.7853,
+      "unique_byte_values": 256,
+      "count_00": 441,
+      "count_ff": 892427
+    },
+    "decoded": {
+      "path": "firmware/utech_umcd-220_decoded_0x26400.bin",
+      "bytes": 156672,
+      "bytes_hex": "0x26400",
+      "sha256": "982ef0290771a334159f834354220bc75e0ae66ca9236dbdee2146d7262f8cb3",
+      "md5": "c06cdadfb1f6db740afd2ffaa778aae2",
+      "crc32": "70b4eaa8",
+      "adler32": "fba0a288",
+      "entropy_bits_per_byte": 7.9166,
+      "unique_byte_values": 256,
+      "count_00": 3638,
+      "count_ff": 1240
+    }
+  },
+  "header": {
+    "range": "0x00000-0x0003F",
+    "plaintext": true,
+    "dwords_le": {
+      "0x00": "0x0000ABCD",
+      "0x04": "0x00A5000A",
+      "0x08": "0x10000000",
+      "0x0C": "0xA8000070",
+      "0x18": "0x2D4C3430",
+      "0x1C": "0x00313030",
+      "0x20": "0x9A249C96",
+      "0x30": "0x2E313030"
+    },
+    "strings": {
+      "0x0018": "04L-001",
+      "0x0030": "001."
+    },
+    "key_byte_at_0x06": "0xA5"
+  },
+  "decode": {
+    "header_preserved": "0x00000-0x0003F",
+    "body": "0x00040-0x263FF: por cada bloque de 8 bytes [A B] -> [B XOR 0xA5, A XOR 0xA5]",
+    "tail_omitted": "0x26400-0xFFFFF (todo 0xFF)",
+    "example_raw_0x40": "a5a5a5a5 9595948b",
+    "example_decoded_0x40": "3030312e 00000000 (\"001.\")"
+  },
+  "layout": {
+    "header_plaintext": [
+      "0x00000",
+      "0x0003F"
+    ],
+    "strings_and_short_routines": [
+      "0x00040",
+      "0x0022F"
+    ],
+    "boot_init_code": [
+      "0x00230",
+      "0x0173F"
+    ],
+    "pointer_and_lookup_table": [
+      "0x01740",
+      "0x017FF"
+    ],
+    "data_tables": [
+      "0x01800",
+      "0x019FF"
+    ],
+    "high_entropy_payload": [
+      "0x01A00",
+      "0x263FF"
+    ],
+    "erased_tail": [
+      "0x26400",
+      "0xFFFFF"
+    ],
+    "programmed_bytes": 156672,
+    "erased_tail_bytes": 891904,
+    "last_non_ff_offset": "0x263FF"
+  },
+  "integrity": {
+    "tail_all_ff": true,
+    "last_64k_all_ff": true,
+    "blocks_4k_total": 256,
+    "blocks_4k_unique": 40,
+    "blocks_4k_all_ff": 217,
+    "blocks_4k_all_00": 0,
+    "non_ff_blocks_unique": true,
+    "partial_block": {
+      "offset": "0x26000",
+      "entropy_bits_per_byte": 2.7518,
+      "count_ff": 3078,
+      "count_00": 7
+    },
+    "entropy_4k_min_excluding_blocks_0_1_38": {
+      "offset": "0x11000",
+      "entropy_bits_per_byte": 7.77
+    },
+    "entropy_4k_max": {
+      "offset": "0x09000",
+      "entropy_bits_per_byte": 7.9315
+    }
+  },
+  "regions": {
+    "raw_programmed_0x00000_0x263FF": {
+      "bytes": 156672,
+      "bytes_hex": "0x26400",
+      "sha256": "61791468862175fe1f2a39de24eb97677c8fb651047be03982dec95bf2306a1b",
+      "md5": "31216db371376d09c0dacb7fa0fbabc0",
+      "crc32": "6f9a2448",
+      "adler32": "ed6484d9",
+      "entropy_bits_per_byte": 7.9175,
+      "unique_byte_values": 256,
+      "count_00": 441,
+      "count_ff": 523
+    },
+    "decoded_boot_tables_0x00040_0x19FF": {
+      "bytes": 6592,
+      "bytes_hex": "0x19C0",
+      "sha256": "c08c3fa1700948ee03ad841d72a500bf29ba3f479e828ca22bdaf8fca4a02238",
+      "md5": "c10f8e7e489ab855a731c307b5d3f5d2",
+      "crc32": "f44b6c46",
+      "adler32": "9f0bd1f0",
+      "entropy_bits_per_byte": 5.1516,
+      "unique_byte_values": 228,
+      "count_00": 2382,
+      "count_ff": 192
+    },
+    "payload_0x1A00_0x263FF": {
+      "bytes": 150016,
+      "bytes_hex": "0x24A00",
+      "sha256": "ca6491630faa9ce9ea6b492087c80704dfe5848ca1ea0e0d4b754ef86c09fb12",
+      "md5": "8d5f5703340d779006307caad6c0873f",
+      "crc32": "8a1bd5f8",
+      "adler32": "82cdc91e",
+      "entropy_bits_per_byte": 7.9506,
+      "unique_byte_values": 256,
+      "count_00": 1214,
+      "count_ff": 1048,
+      "decoded_count_00": 1214,
+      "decoded_count_ff": 1048,
+      "raw_count_00": 391,
+      "raw_count_ff": 509,
+      "decoded_0x1A00_0xDFFF_entropy": 7.9659,
+      "decoded_0xE000_0x263FF_entropy": 7.885,
+      "first_8_dwords_le_at_0x1A00": [
+        "0x81818B81",
+        "0xE91CC4E1",
+        "0x99050A86",
+        "0xA4B31B86",
+        "0x00000000",
+        "0x00024190",
+        "0x000243DD",
+        "0xBA5B337A"
+      ]
+    }
+  },
+  "verdict": {
+    "choice": "A",
+    "label": "Firmware completo y estructuralmente integro (volcado valido)",
+    "caveat": "El payload propietario de 0x1A00-0x263FF (150016 bytes) no pudo descomprimirse ni validarse con checksum conocido; no se descarta corrupcion interna no detectable sin volcado patron o documentacion Sunplus.",
+    "discarded": {
+      "B": "No existe region NVRAM/config en este chip: 0x26400-0xFFFFF es 100% 0xFF (ultimos 64 KiB tambien).",
+      "C": "Bootloader/tablas decodifican coherentemente; sin evidencia de corrupcion en 0x40-0x19FF.",
+      "D": "Sin patrones de lectura defectuosa; tamano exacto, cola FF limpia, ultimo no-FF en 0x263FF, datos de alta entropia uniformes."
+    }
+  }
+}
